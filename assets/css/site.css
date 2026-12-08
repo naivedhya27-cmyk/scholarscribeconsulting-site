@@ -431,3 +431,36 @@ button { font: inherit; }
 @media (max-width: 640px) {
   .bullets--2 { grid-template-columns: 1fr; }
 }
+
+/* rules pages and guides (Step 13 of the SSC lane, 8 Dec 2026): rule tables, quotes from the sources, a date tool,
+   a sample contents page */
+.rules > * + * { margin-top: 18px; }
+.rules p, .rules li { color: var(--ink-2); }
+.rules h3 { margin-top: 30px; font-size: 1.12rem; line-height: 1.4; }
+.rules h3 + p { margin-top: 8px; }
+.tbl-wrap { overflow-x: auto; }
+.tbl { width: 100%; border-collapse: collapse; font-size: .97rem; line-height: 1.5; }
+.tbl caption { caption-side: top; text-align: left; padding-bottom: 10px; font: 600 .95rem/1.4 var(--f); color: var(--ink); }
+.tbl th, .tbl td { text-align: left; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--line); vertical-align: top; overflow-wrap: anywhere; }
+.tbl th { font: 600 .86rem/1.3 var(--f); color: var(--ink-3); border-bottom-color: var(--line-2); }
+.tbl th:last-child, .tbl td:last-child { padding-right: 0; }
+.quote { padding: 2px 0 2px 18px; border-left: 3px solid var(--teal); font-size: 1.02rem; line-height: 1.6; }
+.quote a { color: var(--ink); text-decoration: none; }
+.quote a:hover { text-decoration: underline; }
+.dlc { padding: 22px 24px 20px; border: 1px solid var(--line-2); border-radius: 6px; background: #fff; }
+.dlc h3 { margin-top: 0; }
+.dlc__form { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 20px; margin-top: 14px; }
+.dlc__form label { display: grid; gap: 6px; font: 500 .9rem/1.35 var(--f); color: var(--ink-2); }
+.dlc__form input, .dlc__form select { width: 100%; min-width: 0; padding: 9px 10px; border: 1px solid var(--line-2); border-radius: 4px; font: 400 1rem/1.3 var(--f); color: var(--ink); background: #fff; }
+.dlc__out { margin-top: 16px; }
+.dlc__out p { color: var(--ink-3); }
+.dlc__note { margin-top: 14px; font-size: .88rem; color: var(--ink-3); }
+.toc { list-style: none; margin-top: 10px; }
+.toc li { display: flex; justify-content: space-between; gap: 12px; padding: 3px 0; font-size: 12.8px; line-height: 1.45; color: var(--ink-2); border-bottom: 1px dotted var(--line-2); }
+.ref-ex { margin: 0; padding: 16px 18px; border: 1px dashed var(--line-2); border-radius: 4px; background: #fff; }
+.ref-ex__ref { font-size: .95rem; color: var(--ink); overflow-wrap: anywhere; }
+@media (max-width: 640px) {
+  .dlc { padding: 18px 16px 16px; }
+  .dlc__form { grid-template-columns: 1fr; }
+  .tbl { font-size: .9rem; }
+}
