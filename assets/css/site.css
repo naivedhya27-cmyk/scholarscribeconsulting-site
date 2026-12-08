@@ -406,3 +406,17 @@ button { font: inherit; }
 @media (max-width: 360px) {
   .reach__row a { overflow-wrap: anywhere; }
 }
+
+/* WhatsApp: WhatsApp's own "Chat on WhatsApp" button designs, used as supplied and only scaled
+   (WhatsApp Help Center, "How to use click to chat"; WhatsApp brand guidelines) */
+.wa-btn { display: inline-flex; line-height: 0; border-radius: 8px; }
+.wa-btn img { width: 207px; height: 48px; }
+.wa-float { position: fixed; right: 20px; bottom: 20px; z-index: 50; line-height: 0; border-radius: 8px; }
+.wa-float img { width: 189px; height: 40px; }
+.footer { padding-bottom: 96px; }
+@media (max-width: 640px) {
+  .wa-float { right: 12px; bottom: 12px; }
+  .wa-float img { width: 160px; height: auto; }
+  .footer { padding-bottom: 76px; }
+}
+@media print { .wa-float { display: none; } }
