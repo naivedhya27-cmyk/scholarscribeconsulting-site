@@ -420,3 +420,14 @@ button { font: inherit; }
   .footer { padding-bottom: 76px; }
 }
 @media print { .wa-float { display: none; } }
+
+/* pages for researchers (Step 12 of the SSC lane, 8 Dec 2026): eight service cards in rows, a two-column link list */
+.svcs--many .svc { padding-bottom: 28px; border-bottom: 1px solid var(--line); }
+.svcs--many .svc:nth-child(odd) { padding-left: 0; border-left: 0; }
+.bullets--2 { grid-template-columns: 1fr 1fr; gap: 10px 28px; }
+@media (max-width: 900px) {
+  .svcs--many .svc { border-bottom: 0; }
+}
+@media (max-width: 640px) {
+  .bullets--2 { grid-template-columns: 1fr; }
+}
