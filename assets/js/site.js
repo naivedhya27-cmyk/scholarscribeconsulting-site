@@ -44,6 +44,12 @@
     });
   });
 
+  /* on a phone the floating chat button waits while the page's own chat button is on the screen (site.css, is-away) */
+  var floatBtn = $('.wa-float'), ownBtn = $('main .wa-btn');
+  if (floatBtn && ownBtn && 'IntersectionObserver' in w) {
+    new IntersectionObserver(function (es) { floatBtn.classList.toggle('is-away', es[es.length - 1].isIntersecting); }).observe(ownBtn.parentNode);
+  }
+
   /* blocks fade in once as they come into view; the evidence pages fan out */
   var once = $$('.rv').concat($$('.papers'));
   if ('IntersectionObserver' in w && !reduce) {

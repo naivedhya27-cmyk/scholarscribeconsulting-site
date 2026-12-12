@@ -89,6 +89,7 @@
         <li class="defs__item rv" data-item="d21"><span class="defs__n">3</span><div><h3>Seven years to qualify</h3><p>The whole course, final theory and practical included, must be qualified within seven years of the scheduled completion of training; trainees who had finished training on or before the date of the <a href="https://www.natboard.edu.in/natboard-data/publicnotice/Notice_202607023329.pdf" target="_blank" rel="noopener">notice of 2 July 2026</a>, but not yet qualified, have seven years from that date.</p></div></li>
         <li class="defs__item rv" data-item="d22"><span class="defs__n">4</span><div><h3>One last window for long-pending theses</h3><p>Trainees who had finished training by that date but not submitted a thesis get one final window of twelve months from the <a href="https://www.natboard.edu.in/natboard-data/publicnotice/Notice_202607023329.pdf" target="_blank" rel="noopener">notice of 2 July 2026</a>, with no extension after it.</p></div></li>
         <li class="defs__item rv" data-item="d23"><span class="defs__n">5</span><div><h3>DrNB: a published article in place of the thesis</h3><p>From the 2024 admission session, a DrNB trainee may submit an original research article, published or accepted, in place of the protocol and thesis, under the <a href="https://www.natboard.edu.in/natboard-data/publicnotice/Notice_202508066875.pdf" target="_blank" rel="noopener">NBEMS notice of 6 August 2025</a>. The article must follow the protocol, report work done during training, carry the trainee as first or corresponding author, and appear in a journal in Medline, PubMed Central, Embase, Scopus or the Science Citation Index, as that <a href="https://www.natboard.edu.in/natboard-data/publicnotice/Notice_202508066875.pdf" target="_blank" rel="noopener">notice</a> lists; it does not apply to direct 6-year super speciality courses.</p></div></li>
+        <li class="defs__item rv" data-item="d25"><span class="defs__n">6</span><div><h3>A research course before the thesis</h3><p>Every DNB and DrNB trainee admitted from the 2025 session must complete the Basic Course in Biomedical Research before submitting the thesis, and its e-certificate is needed to sit the final theory examination, under the <a href="https://www.natboard.edu.in/natboard-data/publicnotice/Notice_202604228841.pdf" target="_blank" rel="noopener">NBEMS notice of 22 April 2026</a>. The course is online, open all year and free, with a small fee for the supervised test: 50% in the first 23 assignments lets you take the test, and 50% in the test passes it, as the same <a href="https://nie.icmr.org.in/storage/app/public/2564/NBEMS-Notification.pdf" target="_blank" rel="noopener">notice</a> sets out.</p></div></li>
       </ol>
     </div>
   </section>
@@ -253,12 +254,13 @@
         <li><a href="https://www.natboard.edu.in/viewNotice.php?NBE=MjltT2NzZ0lFTzExUi92YkUwdk5jUT09" target="_blank" rel="noopener">NBEMS notice: Revised Penal provision for Thesis Protocol and Thesis Submission</a></li>
         <li><a href="https://www.natboard.edu.in/viewNotice.php?NBE=ZTdsV3FXZzIzNVNlT1c5OVJ2eTRKdz09" target="_blank" rel="noopener">NBEMS notice: Extension of Last Date for Thesis submission, December session</a></li>
         <li><a href="https://www.natboard.edu.in/natboard-data/publicnotice/Notice_202607023329.pdf" target="_blank" rel="noopener">NBEMS notice: Timelines for Thesis Submission, Thesis Acceptance, Eligibility and Maximum Permissible Duration</a></li>
+        <li><a href="https://www.natboard.edu.in/natboard-data/publicnotice/Notice_202604228841.pdf" target="_blank" rel="noopener">NBEMS notice: Implementation of Basic Course in Biomedical Research (BCBR) for DNB and DrNB Trainees</a>, also held by <a href="https://nie.icmr.org.in/storage/app/public/2564/NBEMS-Notification.pdf" target="_blank" rel="noopener">ICMR's National Institute of Epidemiology</a>, which runs the course</li>
         <li><a href="https://www.natboard.edu.in/natboard-data/publicnotice/Notice_202508066875.pdf" target="_blank" rel="noopener">NBEMS notice: Original Research Article in Lieu of Thesis for DrNB trainees</a></li>
         <li><a href="https://www.natboard.edu.in/natboard-data/publicnotice/Notice_202311105632.pdf" target="_blank" rel="noopener">NBEMS notice: Penal provision for Late Thesis Protocol and Thesis submission</a></li>
         <li><a href="https://www.natboard.edu.in/natboard-data/publicnotice/Notice_202311106383.pdf" target="_blank" rel="noopener">NBEMS notice: Discontinuation of hard copy of thesis protocol and thesis</a></li>
         <li><a href="https://natboard.edu.in/thesisonline/index" target="_blank" rel="noopener">NBEMS thesis portal</a></li>
       </ol>
-      <p class="rv" data-el="reviewed">Last updated and reviewed on <time datetime="2026-12-08">8 December 2026</time>, against the NBEMS texts listed above.</p>
+      <p class="rv" data-el="reviewed">Last updated and reviewed on <time datetime="2026-12-12">12 December 2026</time>, against the NBEMS texts listed above.</p>
     </div>
   </section>
 
@@ -324,6 +326,7 @@
     if(isNew){
       t.push(s?('Protocol: due by '+fmt(addMonths(s,12))+', the same date for everyone in the session (one year from the scheduled last date of joining).'):'Protocol: due one year from the scheduled last date of joining, the same date for everyone in the session.');
       t.push('Thesis: due '+(yrs===3?26:15)+' months from your own date of joining.');
+      t.push('Before the thesis: pass the Basic Course in Biomedical Research (BCBR). The final theory exam needs its certificate.');
     }else{
       t.push('Protocol: due '+(yrs===3?180:90)+' days from your date of joining.');
       t.push('Thesis: due '+(yrs===3?26:15)+' months from joining, or '+(yrs===3?27:16)+' with the late fee.');
@@ -350,6 +353,7 @@
     var r='';
     if(isNew){
       r+=row('Protocol due',s?('by '+fmt(addMonths(s,12))+', one year from the scheduled last date of joining'):'enter the scheduled last date of joining');
+      r+=row('Before the thesis','pass the Basic Course in Biomedical Research; its certificate is also needed for the final theory examination');
       r+=row('Thesis due',fmt(addMonths(j,yrs===3?26:15)));
     }else{
       r+=row('Protocol due',fmt(addDays(j,(yrs===3?180:90)-1))+' (day '+(yrs===3?180:90)+')');

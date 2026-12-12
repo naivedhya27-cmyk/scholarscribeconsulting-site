@@ -470,3 +470,17 @@ button { font: inherit; }
   .dlc__share .btn { flex: 1 1 100%; }
   .tbl { font-size: .9rem; }
 }
+/* a rules table with a column for each college (growth lane, 12 Dec 2026): on a phone each rule is a block of labelled
+   lines; whole words stay whole in it and in a tool's result */
+.tbl--stack td, .tbl--stack th, .tbl--fit td, .tbl--fit th { overflow-wrap: break-word; }
+.tbl-wrap + p { margin-top: 16px; }
+@media (max-width: 640px) {
+  .tbl--stack, .tbl--stack caption, .tbl--stack tbody, .tbl--stack tr, .tbl--stack td { display: block; }
+  .tbl--stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .tbl--stack tr { padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .tbl--stack td { padding: 3px 0; border-bottom: 0; }
+  .tbl--stack td:first-child { font-weight: 600; color: var(--ink); }
+  .tbl--stack td[data-th]::before { content: attr(data-th) ": "; font-weight: 600; color: var(--ink-3); }
+  /* the floating chat button waits while the page's own chat button is on the screen, so it never covers the links beside it */
+  .wa-float.is-away { visibility: hidden; opacity: 0; }
+}
