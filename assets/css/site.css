@@ -455,6 +455,11 @@ button { font: inherit; }
 .dlc__out { margin-top: 16px; }
 .dlc__out p { color: var(--ink-3); }
 .dlc__note { margin-top: 14px; font-size: .88rem; color: var(--ink-3); }
+/* a tool's result passed on: to the batch, to a calendar, to the clipboard (growth lane, 12 Dec 2026) */
+.dlc__share { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); }
+.dlc__share[hidden] { display: none; }
+.dlc__share p { flex: 1 0 100%; font-weight: 500; color: var(--ink); }
+.dlc__share--tbl { margin-top: 0; border-top: 0; }
 .toc { list-style: none; margin-top: 10px; }
 .toc li { display: flex; justify-content: space-between; gap: 12px; padding: 3px 0; font-size: 12.8px; line-height: 1.45; color: var(--ink-2); border-bottom: 1px dotted var(--line-2); }
 .ref-ex { margin: 0; padding: 16px 18px; border: 1px dashed var(--line-2); border-radius: 4px; background: #fff; }
@@ -462,5 +467,6 @@ button { font: inherit; }
 @media (max-width: 640px) {
   .dlc { padding: 18px 16px 16px; }
   .dlc__form { grid-template-columns: 1fr; }
+  .dlc__share .btn { flex: 1 1 100%; }
   .tbl { font-size: .9rem; }
 }

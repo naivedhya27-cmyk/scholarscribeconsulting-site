@@ -131,7 +131,13 @@
           <label>Scheduled last date of joining after the last counselling round (2025 session or later) <input type="date" id="c-sched"></label>
         </form>
         <div class="dlc__out" id="c-out" aria-live="polite"></div>
-        <p class="dlc__note">Worked in your browser from the tables above; nothing is sent anywhere. Day counts take the date of joining as day one, which the guideline does not define, so treat the earlier date as yours. Check each date against your session's information bulletin.</p>
+        <div class="dlc__share dlc__share--tbl" id="c-share" hidden>
+          <p>Your batch works to the same rules. Send them on, or keep your own dates.</p>
+          <a class="btn btn--primary" id="c-send" data-act="sh" href="https://wa.me/?text=" target="_blank" rel="noopener">Send to your batch on WhatsApp</a>
+          <button type="button" class="btn btn--plain" id="c-ics" data-act="ics">Add to my calendar</button>
+          <button type="button" class="btn btn--plain" id="c-copy" data-act="cp">Copy my dates</button>
+        </div>
+        <p class="dlc__note">Worked in your browser from the tables above; the dates you type are never sent to us. Day counts take the date of joining as day one, which the guideline does not define, so treat the earlier date as yours. Check each date against your session's information bulletin.</p>
       </div>
     </div>
   </section>
@@ -309,7 +315,36 @@
   function fmt(d){return d.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});}
   function parse(v){if(!v)return null;var p=v.split('-');if(p.length!==3)return null;var d=new Date(+p[0],+p[1]-1,+p[2]);return isNaN(d)?null:d;}
   function row(a,b){return '<tr><td>'+a+'</td><td>'+b+'</td></tr>';}
+  var URL0='https://scholarscribeconsulting.com/dnb-thesis-submission/',mine=[],cal=[];
+  function two(n){return (n<10?'0':'')+n;}
+  function ymd(d){return ''+d.getFullYear()+two(d.getMonth()+1)+two(d.getDate());}
+  /* the batch message: the rules everyone shares, the one common date when it is known, and the page for their own */
+  function batch(isNew,yrs,s){
+    var t=['DNB thesis dates, from the NBEMS notices:'];
+    if(isNew){
+      t.push(s?('Protocol: due by '+fmt(addMonths(s,12))+', the same date for everyone in the session (one year from the scheduled last date of joining).'):'Protocol: due one year from the scheduled last date of joining, the same date for everyone in the session.');
+      t.push('Thesis: due '+(yrs===3?26:15)+' months from your own date of joining.');
+    }else{
+      t.push('Protocol: due '+(yrs===3?180:90)+' days from your date of joining.');
+      t.push('Thesis: due '+(yrs===3?26:15)+' months from joining, or '+(yrs===3?27:16)+' with the late fee.');
+    }
+    t.push('Work out your own dates: '+URL0+'?from=batch');
+    return t.join('\n');
+  }
+  function ics(){
+    var st=new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d+/,''),L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Scholar Scribe Consulting//DNB thesis dates//EN','CALSCALE:GREGORIAN'];
+    cal.forEach(function(c,i){
+      var n=addDays(c[1],1);
+      L.push('BEGIN:VEVENT','UID:'+ymd(c[1])+'-'+i+'-dnb@scholarscribeconsulting.com','DTSTAMP:'+st,'DTSTART;VALUE=DATE:'+ymd(c[1]),'DTEND;VALUE=DATE:'+ymd(n),'SUMMARY:'+c[0],'DESCRIPTION:Worked out from the NBEMS notices. Rules and sources: '+URL0);
+      [90,30,7].forEach(function(k){L.push('BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+c[0],'TRIGGER:-P'+k+'D','END:VALARM');});
+      L.push('END:VEVENT');
+    });
+    L.push('END:VCALENDAR');
+    /* RFC 5545: lines end in CR LF and a line over 75 octets is folded */
+    return L.map(function(x){var o='';while(x.length>74){o+=x.slice(0,74)+'\r\n ';x=x.slice(74);}return o+x;}).join('\r\n')+'\r\n';
+  }
   function run(){
+    el('c-share').hidden=true;mine=[];cal=[];
     var j=parse(el('c-join').value),s=parse(el('c-sched').value),yrs=+el('c-course').value,isNew=el('c-session').value==='new',out=el('c-out');
     if(!j){out.innerHTML='<p>Enter your date of joining.</p>';return;}
     var r='';
@@ -328,7 +363,24 @@
     r+=row('Latest a thesis can be submitted',fmt(addMonths(end,24)));
     r+=row('Course to be qualified by',fmt(addMonths(end,84)));
     out.innerHTML='<div class="tbl-wrap"><table class="tbl"><tbody>'+r+'</tbody></table></div>';
+    if(isNew){if(s)cal.push(['DNB thesis protocol due',addMonths(s,12)]);cal.push(['DNB thesis due',addMonths(j,yrs===3?26:15)]);}
+    else{cal.push(['DNB thesis protocol due',addDays(j,(yrs===3?180:90)-1)]);cal.push(['DNB thesis due',addMonths(j,yrs===3?26:15)]);}
+    cal.push(['Last date a DNB thesis can be submitted',addMonths(end,24)]);
+    [].forEach.call(out.querySelectorAll('tr'),function(tr){mine.push(tr.cells[0].textContent+': '+tr.cells[1].textContent);});
+    el('c-send').href='https://wa.me/?text='+encodeURIComponent(batch(isNew,yrs,s));
+    el('c-share').hidden=false;
   }
+  el('c-ics').addEventListener('click',function(){
+    var b=new Blob([ics()],{type:'text/calendar;charset=utf-8'}),a=document.createElement('a');
+    a.href=window.URL.createObjectURL(b);a.download='DNB thesis dates.ics';document.body.appendChild(a);a.click();document.body.removeChild(a);
+    setTimeout(function(){window.URL.revokeObjectURL(a.href);},4000);
+  });
+  el('c-copy').addEventListener('click',function(){
+    var b=this,k=b.textContent,t='My DNB thesis dates\n'+mine.join('\n')+'\n'+URL0;
+    function ok(){b.textContent='Copied';setTimeout(function(){b.textContent=k;},1600);}
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(ok,function(){});return;}
+    var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{if(document.execCommand('copy'))ok();}catch(e){}document.body.removeChild(a);
+  });
   ['c-join','c-sched','c-course','c-session'].forEach(function(i){var x=el(i);if(x){x.addEventListener('change',run);x.addEventListener('input',run);}});
 })();
 </script>

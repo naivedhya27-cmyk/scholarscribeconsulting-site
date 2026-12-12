@@ -102,7 +102,11 @@
           <button type="button" class="btn btn--primary" id="t-go">Show the test</button>
         </form>
         <div class="dlc__out" id="t-out" data-el="tool-out" aria-live="polite"></div>
-        <p class="dlc__note">Worked in your browser from the table further down; nothing is sent anywhere. The chooser names tests and where SPSS keeps them; it does not analyse data.</p>
+        <div class="dlc__share" id="t-share" hidden>
+          <a class="btn btn--primary" id="t-send" data-act="sh" href="https://wa.me/?text=" target="_blank" rel="noopener">Send to a colleague on WhatsApp</a>
+          <button type="button" class="btn btn--plain" id="t-copy" data-act="cp">Copy the test and its menu</button>
+        </div>
+        <p class="dlc__note">Worked in your browser from the table further down; your answers are never sent to us. The chooser names tests and where SPSS keeps them; it does not analyse data.</p>
       </div>
     </div>
   </section>
@@ -388,7 +392,21 @@
       if(NOTE[d+'|'+o])h+='<p>'+esc(NOTE[d+'|'+o])+'</p>';
     }
     out.innerHTML=h;
+    el('t-share').hidden=!k.length;
+    if(k.length){
+      var pick=function(id){var s=el(id);return s.options[s.selectedIndex].text.replace(/ \(.*$/,'').toLowerCase();};
+      said='Which statistical test to use. Outcome: '+pick('t-outcome')+'. Compared across: '+pick('t-design')+'.\n'+
+        k.map(function(x){var t=T[x];return t[0]+' (SPSS: '+t[1]+')';}).join('\n');
+      el('t-send').href='https://wa.me/?text='+encodeURIComponent(said+'\nChoose the test for your own data: '+URL0+'?from=batch');
+    }
   }
+  var URL0='https://scholarscribeconsulting.com/spss-analysis-types/',said='';
+  el('t-copy').addEventListener('click',function(){
+    var b=this,l=b.textContent,t=said+'\n'+URL0;
+    function ok(){b.textContent='Copied';setTimeout(function(){b.textContent=l;},1600);}
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(ok,function(){});return;}
+    var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{if(document.execCommand('copy'))ok();}catch(e){}document.body.removeChild(a);
+  });
   var b=el('t-go');if(b)b.addEventListener('click',run);
   ['t-outcome','t-design'].forEach(function(i){var x=el(i);if(x)x.addEventListener('change',run);});
 })();
