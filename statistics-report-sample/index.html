@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample statistics report, checked against a trial | Scholar Scribe Consulting</title>
+<meta name="description" content="A sample statistical analysis report on a published trial's open data: PDF, Word file and R script, with every printed figure set beside the new one.">
+<link rel="canonical" href="https://scholarscribeconsulting.com/statistics-report-sample/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scholar Scribe Consulting">
+<meta property="og:url" content="https://scholarscribeconsulting.com/statistics-report-sample/">
+<meta property="og:title" content="Sample statistics report, checked against a trial | Scholar Scribe Consulting">
+<meta property="og:description" content="A sample statistical analysis report on a published trial's open data: PDF, Word file and R script, with every printed figure set beside the new one.">
+<meta property="og:image" content="https://scholarscribeconsulting.com/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="preload" href="/assets/fonts/switzer-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/switzer-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
+<script>(function(){var h=document.documentElement;h.classList.add('js');setTimeout(function(){if(!window.__ssReady)h.classList.add('reveal-all');},3000);})();</script>
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script src="/assets/js/site.js" defer></script>
+<script src="/assets/js/visits.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="nav" aria-label="Main">
+    <a class="nav__logo" href="/" aria-label="Scholar Scribe Consulting, home"><img src="/assets/img/lockup.png" alt="Scholar Scribe Consulting" width="781" height="240"></a>
+    <div class="nav__links">
+      <a href="/report-checks/">Report checks</a>
+      <a href="/evidence-reviews/">Evidence reviews</a>
+      <a href="/researchers/">For researchers</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+    </div>
+    <a class="btn btn--primary btn--sm nav__cta" href="/contact/">Request a quote</a>
+    <button class="nav__burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+  </nav>
+  <div class="menu" id="menu" aria-hidden="true">
+    <a href="/">Home</a>
+    <a href="/report-checks/">Report checks</a>
+    <a href="/evidence-reviews/">Evidence reviews</a>
+    <a href="/researchers/">For researchers</a>
+    <a href="/about/">About</a>
+    <a href="/contact/">Contact</a>
+    <a class="btn btn--primary" href="/contact/">Request a quote</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-head">
+    <div class="container page-head__grid">
+      <div>
+        <h1 class="h1 pre">A sample statistics report you can check line by line</h1>
+        <p class="lead pre" data-el="answer">This is the report we would send you, written on the open data of a published trial of 602 patients. The main result is the same as the paper&rsquo;s: pancreatitis in 27 of 295 patients given indomethacin and in 52 of 307 given placebo, P = 0.005 (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3339271/" target="_blank" rel="noopener">Elmunzer and colleagues, 2012</a>). The data can give 29 of the figures the paper prints: 17 come out the same to the last digit, and the other 12 are listed below with how far apart they are.</p>
+        <div class="page-head__actions pre">
+          <a class="wa-btn" href="https://wa.me/917850989290?text=Hello%2C%20I%20would%20like%20a%20quote.%20%5BSample%20statistics%20report%20page%5D" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><img src="/assets/img/wa/WhatsAppButtonGreenLarge.svg" alt="Chat on WhatsApp" width="207" height="48"></a>
+          <a class="textlink" href="#files">Open the report</a>
+          <a class="textlink" data-act="sh" href="https://wa.me/?text=A%20sample%20statistics%20report%20on%20a%20published%20trial%2C%20with%20the%20R%20script%20and%20every%20figure%20set%20beside%20the%20paper%3A%20https%3A%2F%2Fscholarscribeconsulting.com%2Fstatistics-report-sample%2F%3Ffrom%3Dbatch" target="_blank" rel="noopener">Send this page to a colleague</a>
+        </div>
+      </div>
+      <figure class="page-head__fig pre" data-el="sample">
+        <article class="sheet sheet--issue">
+          <div class="issue__top"><span class="issue__brand"><img src="/assets/img/mark.png" alt="" width="587" height="600">Statistics report</span><span class="issue__no">Table 2</span></div>
+          <h4 class="issue__title">Pancreatitis after ERCP, by group</h4>
+          <div class="issue__pair">
+            <div class="issue__q issue__q--report"><small>Indomethacin, n = 295</small><p>27 patients, 9.2%</p></div>
+            <div class="issue__q issue__q--source"><small>Placebo, n = 307</small><p>52 patients, 16.9%</p></div>
+          </div>
+          <div class="issue__sec"><h5>Result</h5><p>7.8 fewer cases for every 100 patients treated (95% CI 2.4 to 13.2), P = 0.005. About 13 patients need the treatment to prevent one case.</p></div>
+          <div class="issue__sec"><h5>Test and why</h5><p>Fisher&rsquo;s exact test, two-sided: two separate groups and a yes or no outcome.</p></div>
+          <div class="issue__sec"><h5>In the paper</h5><p>27 of 295 and 52 of 307, P = 0.005.</p></div>
+        </article>
+        <figcaption class="caption">The main result of the report. The patients are real: the trial&rsquo;s data are open to anyone.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="files">
+    <div class="container split">
+      <div class="split__head sticky">
+        <h2 class="h2 rv">Open the report</h2>
+        <p class="lead rv">Five pages, four tables and two figures, in the layout you would receive.</p>
+        <div class="dlc__share rv" style="border-top:0;padding-top:0">
+          <a class="btn btn--primary" data-act="dl" href="/assets/files/statistics-report-sample.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn btn--plain" data-act="dl" href="/assets/files/statistics-report-sample.docx" download>Word file</a>
+          <a class="btn btn--plain" data-act="dl" href="/assets/files/statistics-report-sample.R" download>R script</a>
+        </div>
+      </div>
+      <ol class="defs">
+        <li class="defs__item rv"><span class="defs__n">1</span><div><h3>The methods paragraphs</h3><p>Each test named, with why it suits the data, ready for a methods section.</p></div></li>
+        <li class="defs__item rv"><span class="defs__n">2</span><div><h3>The baseline table</h3><p>The two groups side by side, with the standardised difference. A trial that randomised its patients needs no P value here.</p></div></li>
+        <li class="defs__item rv"><span class="defs__n">3</span><div><h3>The main result</h3><p>The counts, the risk difference and the risk ratio with their 95% confidence intervals, the P value and the number needed to treat.</p></div></li>
+        <li class="defs__item rv"><span class="defs__n">4</span><div><h3>The adjusted model</h3><p>A logistic regression with seven terms on 79 events, each odds ratio with its interval.</p></div></li>
+        <li class="defs__item rv"><span class="defs__n">5</span><div><h3>The subgroups</h3><p>Four pairs in one figure, each with a test of whether the effect differs.</p></div></li>
+        <li class="defs__item rv"><span class="defs__n">6</span><div><h3>What it means, and what it cannot show</h3><p>The result in two plain sentences, then the questions these data cannot answer.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section--wash" id="check-lines">
+    <div class="container rules">
+      <h2 class="h2 rv">The figures that differ from the paper</h2>
+      <p class="rv">The released file is the trial&rsquo;s own, yet it is not the printed table row for row. In seven lines a count differs by one patient. In three the last digit differs by one. Two P values differ, both far above 0.05. No conclusion of the paper changes.</p>
+      <div class="rv">
+        <div class="tbl-wrap">
+          <table class="tbl tbl--stack">
+            <caption>The 12 lines that differ, indomethacin first and placebo second</caption>
+            <thead><tr><th>Figure</th><th>The paper</th><th>This analysis</th><th>Difference</th></tr></thead>
+            <tbody>
+              <tr><td>Age, years, mean (SD)</td><td data-th="The paper">44.4 (13.5), 46.0 (13.1)</td><td data-th="This analysis">44.5 (13.5), 46.0 (13.1)</td><td data-th="Difference">The last digit</td></tr>
+              <tr><td>Recurrent pancreatitis, n (%)</td><td data-th="The paper">85 (28.8), 94 (30.6)</td><td data-th="This analysis">86 (29.2), 94 (30.6)</td><td data-th="Difference">One patient</td></tr>
+              <tr><td>Sphincter of Oddi manometry, n (%)</td><td data-th="The paper">155 (52.5), 160 (52.1)</td><td data-th="This analysis">156 (52.9), 160 (52.1)</td><td data-th="Difference">One patient</td></tr>
+              <tr><td>Difficult cannulation, n (%)</td><td data-th="The paper">79 (26.8), 77 (25.1)</td><td data-th="This analysis">80 (27.1), 77 (25.1)</td><td data-th="Difference">One patient</td></tr>
+              <tr><td>Pancreatic sphincterotomy, n (%)</td><td data-th="The paper">172 (58.3), 170 (55.4)</td><td data-th="This analysis">173 (58.6), 170 (55.4)</td><td data-th="Difference">One patient</td></tr>
+              <tr><td>Biliary sphincterotomy, n (%)</td><td data-th="The paper">172 (58.3), 171 (55.7)</td><td data-th="This analysis">173 (58.6), 171 (55.7)</td><td data-th="Difference">One patient</td></tr>
+              <tr><td>Pancreatic stent placed, n (%)</td><td data-th="The paper">246 (83.4), 250 (81.4)</td><td data-th="This analysis">247 (83.7), 249 (81.1)</td><td data-th="Difference">One patient</td></tr>
+              <tr><td>Trainee took part, n (%)</td><td data-th="The paper">142 (48.1), 140 (45.6)</td><td data-th="This analysis">143 (48.5), 140 (45.6)</td><td data-th="Difference">One patient</td></tr>
+              <tr><td>Risk difference, percentage points</td><td data-th="The paper">7.7</td><td data-th="This analysis">7.8</td><td data-th="Difference">The last digit</td></tr>
+              <tr><td>P value for the effect across the risk score</td><td data-th="The paper">0.52</td><td data-th="This analysis">0.55</td><td data-th="Difference">Another P value</td></tr>
+              <tr><td>Pancreatitis without a pancreatic stent, % (P value)</td><td data-th="The paper">6.3, 20.6 (0.049)</td><td data-th="This analysis">6.3, 20.7 (0.049)</td><td data-th="Difference">The last digit</td></tr>
+              <tr><td>P value for bleeding</td><td data-th="The paper">0.72</td><td data-th="This analysis">0.55</td><td data-th="Difference">Another P value</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <details class="rv">
+        <summary class="textlink">The 17 lines that are the same</summary>
+        <div class="tbl-wrap" style="margin-top:14px">
+          <table class="tbl tbl--fit">
+            <thead><tr><th>Figure</th><th>The paper and this analysis</th></tr></thead>
+            <tbody>
+              <tr><td>Patients randomised</td><td>295, 307</td></tr>
+              <tr><td>Female sex, n (%)</td><td>229 (77.6), 247 (80.5)</td></tr>
+              <tr><td>Previous pancreatitis after ERCP, n (%)</td><td>47 (15.9), 49 (16.0)</td></tr>
+              <tr><td>Suspected sphincter of Oddi dysfunction, any type, n (%)</td><td>248 (84.1), 247 (80.5)</td></tr>
+              <tr><td>Suspected sphincter of Oddi dysfunction, type 1, n (%)</td><td>38 (12.9), 43 (14.0)</td></tr>
+              <tr><td>Suspected sphincter of Oddi dysfunction, type 2, n (%)</td><td>139 (47.1), 135 (44.0)</td></tr>
+              <tr><td>Suspected sphincter of Oddi dysfunction, type 3, n (%)</td><td>71 (24.1), 69 (22.5)</td></tr>
+              <tr><td>Precut sphincterotomy, n (%)</td><td>15 (5.1), 17 (5.5)</td></tr>
+              <tr><td>Pancreatic acinarization, n (%)</td><td>15 (5.1), 12 (3.9)</td></tr>
+              <tr><td>Ampullectomy, n (%)</td><td>9 (3.1), 9 (2.9)</td></tr>
+              <tr><td>Pancreatitis after ERCP, n (%)</td><td>27 (9.2), 52 (16.9)</td></tr>
+              <tr><td>P value for pancreatitis</td><td>0.005</td></tr>
+              <tr><td>Number needed to treat</td><td>13</td></tr>
+              <tr><td>Relative risk reduction, %</td><td>46</td></tr>
+              <tr><td>Pancreatitis with a pancreatic stent, % (P value)</td><td>9.7, 16.1 (0.04)</td></tr>
+              <tr><td>Pancreatitis with no suspected dysfunction, % (P value)</td><td>8.5, 20.0 (0.11)</td></tr>
+              <tr><td>Clinically significant bleeding, patients</td><td>4, 7</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+      <p class="rv">One code needed care. The help page of the data file says that a 2 in the bleeding column means a bleed. Read that way, the file gives 7 and 9 patients. Code 1 gives 4 and 7, the counts the paper prints, so the report uses code 1 and says so.</p>
+    </div>
+  </section>
+
+  <section class="section" id="ask">
+    <div class="container split">
+      <div class="split__head sticky">
+        <h2 class="h2 rv">Six things to ask of any statistics report</h2>
+        <p class="lead rv">Whoever does your analysis, ask for these before you accept it.</p>
+        <div class="dlc__share rv" style="border-top:0;padding-top:0">
+          <a class="btn btn--primary" id="s-send" data-act="sh" href="https://wa.me/?text=Six%20things%20to%20ask%20of%20any%20statistics%20report%20before%20you%20accept%20it%3A%0A1.%20The%20number%20analysed%20in%20each%20group%0A2.%20The%20test%20for%20each%20objective%2C%20and%20why%0A3.%20The%20size%20of%20the%20effect%20with%20its%2095%25%20confidence%20interval%0A4.%20The%20same%20number%20in%20the%20text%2C%20the%20table%20and%20the%20figure%0A5.%20The%20script%20or%20the%20output%20behind%20every%20table%0A6.%20What%20the%20data%20cannot%20show%0AA%20full%20sample%2C%20checked%20against%20a%20published%20trial%3A%20https%3A%2F%2Fscholarscribeconsulting.com%2Fstatistics-report-sample%2F%3Ffrom%3Dbatch" target="_blank" rel="noopener">Send the six on WhatsApp</a>
+          <button type="button" class="btn btn--plain" id="s-copy" data-act="cp" data-copy="Six things to ask of any statistics report before you accept it:&#10;1. The number analysed in each group&#10;2. The test for each objective, and why&#10;3. The size of the effect with its 95% confidence interval&#10;4. The same number in the text, the table and the figure&#10;5. The script or the output behind every table&#10;6. What the data cannot show&#10;A full sample, checked against a published trial: https://scholarscribeconsulting.com/statistics-report-sample/">Copy the six</button>
+        </div>
+      </div>
+      <ol class="defs">
+        <li class="defs__item rv"><span class="defs__n">1</span><div><h3>The number analysed in each group</h3><p>And how many were left out, with the reason.</p></div></li>
+        <li class="defs__item rv"><span class="defs__n">2</span><div><h3>The test for each objective, and why</h3><p>One line each, so you can defend the choice.</p></div></li>
+        <li class="defs__item rv"><span class="defs__n">3</span><div><h3>The size of the effect with its 95% confidence interval</h3><p>A P value alone does not say how large the difference is.</p></div></li>
+        <li class="defs__item rv"><span class="defs__n">4</span><div><h3>The same number in the text, the table and the figure</h3><p>Pick three and compare them. It takes a minute.</p></div></li>
+        <li class="defs__item rv"><span class="defs__n">5</span><div><h3>The script or the output behind every table</h3><p>So a reviewer&rsquo;s question can be answered months later.</p></div></li>
+        <li class="defs__item rv"><span class="defs__n">6</span><div><h3>What the data cannot show</h3><p>A report with no limits has not looked for them.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section--wash" id="run">
+    <div class="container rules">
+      <h2 class="h2 rv">Run it yourself</h2>
+      <p class="rv">The script needs R and one free package, <a href="https://cran.r-project.org/package=medicaldata" target="_blank" rel="noopener">medicaldata</a>, which carries the trial&rsquo;s data under the <a href="https://github.com/higgi13425/medicaldata/blob/master/LICENSE.md" target="_blank" rel="noopener">MIT licence</a>. Type <code>install.packages("medicaldata")</code> once, then run the script. It prints all 215 numbers of the report&rsquo;s four tables in a few seconds.</p>
+      <p class="rv">If one of your numbers is not the same, <a href="mailto:academic@scholarscribeconsulting.com">write to us</a> and we will look into it.</p>
+    </div>
+  </section>
+
+  <section class="section" data-el="paa" id="questions">
+    <div class="container rules">
+      <h2 class="h2 rv">Questions people ask</h2>
+      <h3 class="rv">What should a statistical analysis report include?</h3>
+      <p class="rv">The number analysed in each group, the test for each objective and why it was chosen, the size of each effect with its 95% confidence interval, tables and figures that agree with the text, the script or output behind them, and a sentence on what the data cannot show.</p>
+      <h3 class="rv">Can I use this report as a template for my thesis?</h3>
+      <p class="rv">As a layout, yes. The words and the numbers of your chapter have to come from your own study.</p>
+      <h3 class="rv">My data are in Excel or SPSS. Is that a problem?</h3>
+      <p class="rv">No. An Excel, SPSS or Stata file is enough, with a note of what each code means. If you want to find the test first, the <a href="/spss-analysis-types/">test chooser</a> is free.</p>
+      <h3 class="rv">Would my data be shown like this?</h3>
+      <p class="rv">No. This sample uses a trial whose data were released for anyone to use. What you send us is kept confidential, as the <a href="/privacy/">privacy page</a> says.</p>
+    </div>
+  </section>
+
+  <section class="section section--rule">
+    <div class="container">
+      <h2 class="h2 rv">The same report on your data</h2>
+      <div class="svcs svcs--many">
+        <div class="svc rv">
+          <h3>Biostatistics</h3>
+          <p>An analysis plan agreed before any result is seen, the analysis in R, and every test explained.</p>
+          <a class="svc__link" href="/biostatistics/">More on biostatistics</a>
+        </div>
+        <div class="svc rv">
+          <h3>Sample size</h3>
+          <p>How many participants the study needs, with each input taken from a source you can cite.</p>
+          <a class="svc__link" href="/sample-size/">More on sample size calculation</a>
+        </div>
+      </div>
+      <p class="rv" style="margin-top:28px"><a class="textlink" href="/researchers/">All services for researchers</a></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container rules">
+      <h2 class="h2 rv">Sources</h2>
+      <ol class="plainlist" data-el="sources">
+        <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3339271/" target="_blank" rel="noopener">Elmunzer BJ, Scheiman JM, Lehman GA, et al. A randomized trial of rectal indomethacin to prevent post-ERCP pancreatitis. N Engl J Med. 2012;366:1414-22</a></li>
+        <li><a href="https://cran.r-project.org/package=medicaldata" target="_blank" rel="noopener">medicaldata, an R package of medical data sets, version 0.2.0 (the data set is indo_rct)</a></li>
+        <li><a href="https://github.com/higgi13425/medicaldata/blob/master/LICENSE.md" target="_blank" rel="noopener">The package&rsquo;s licence</a></li>
+      </ol>
+      <p class="rv" data-el="reviewed">Last updated and reviewed on <time datetime="2026-12-12">12 December 2026</time>. Scholar Scribe Consulting had no part in the trial, and its authors had no part in this report.</p>
+    </div>
+  </section>
+
+<div id="check">
+
+  <section class="contact">
+    <div class="container contact__grid">
+      <div>
+        <h2 class="h2 rv">Send your data and objectives, and the date you need the results by.</h2>
+        <p class="lead rv">Send it on WhatsApp or by email. A first look is free: we reply in writing with what it needs, the scope and a price, before you pay anything.</p>
+        <div class="contact__actions rv"><a class="wa-btn" href="https://wa.me/917850989290?text=Hello%2C%20I%20would%20like%20a%20quote.%20%5BSample%20statistics%20report%20page%5D" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><img src="/assets/img/wa/WhatsAppButtonGreenLarge.svg" alt="Chat on WhatsApp" width="207" height="48"></a><a class="btn btn--plain" href="mailto:academic@scholarscribeconsulting.com">Email us</a></div>
+      </div>
+      <div class="reach rv">
+        <div class="reach__row"><small>WhatsApp</small><a href="https://wa.me/917850989290?text=Hello%2C%20I%20would%20like%20a%20quote.%20%5BSample%20statistics%20report%20page%5D" target="_blank" rel="noopener">+91 78509 89290</a></div>
+        <div class="reach__row"><small>Email</small><span class="reach__mail"><a href="mailto:academic@scholarscribeconsulting.com">academic@scholarscribeconsulting.com</a><button class="copy-btn" type="button" data-copy="academic@scholarscribeconsulting.com">Copy</button></span></div>
+      </div>
+    </div>
+  </section>
+
+</div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div>
+        <a class="footer__logo" href="/" aria-label="Scholar Scribe Consulting, home"><img src="/assets/img/lockup.png" alt="Scholar Scribe Consulting" width="781" height="240"></a>
+        <p class="footer__line">Report checks and evidence reviews, with every finding checked and signed off by a physician.</p>
+      </div>
+      <ul class="footer__links">
+        <li><a href="/report-checks/">Report checks</a></li>
+        <li><a href="/evidence-reviews/">Evidence reviews</a></li>
+        <li><a href="/researchers/">For researchers</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/contact/">Contact</a></li>
+        <li><a href="/privacy/">Privacy</a></li>
+      </ul>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; 2026 Scholar Scribe Consulting</span>
+      <span><a href="mailto:academic@scholarscribeconsulting.com">academic@scholarscribeconsulting.com</a> &middot; WhatsApp <a href="https://wa.me/917850989290?text=Hello%2C%20I%20would%20like%20a%20quote.%20%5BSample%20statistics%20report%20page%5D" target="_blank" rel="noopener">+91 78509 89290</a> &middot; India Standard Time (UTC+5:30)</span>
+    </div>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/917850989290?text=Hello%2C%20I%20would%20like%20a%20quote.%20%5BSample%20statistics%20report%20page%5D" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><img src="/assets/img/wa/WhatsAppButtonGreenMedium.svg" alt="Chat on WhatsApp" width="189" height="40"></a>
+
+</body>
+</html>

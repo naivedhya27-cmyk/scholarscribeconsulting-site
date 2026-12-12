@@ -470,6 +470,9 @@ button { font: inherit; }
   .dlc__share .btn { flex: 1 1 100%; }
   .tbl { font-size: .9rem; }
 }
+/* the sample report page (growth lane, 12 Dec 2026): lines folded away until asked for, and a command to type */
+details summary { cursor: pointer; color: var(--blue); }
+code { font: 500 .92em/1.4 ui-monospace, Consolas, monospace; overflow-wrap: anywhere; }
 /* a rules table with a column for each college (growth lane, 12 Dec 2026): on a phone each rule is a block of labelled
    lines; whole words stay whole in it and in a tool's result */
 .tbl--stack td, .tbl--stack th, .tbl--fit td, .tbl--fit th { overflow-wrap: break-word; }
