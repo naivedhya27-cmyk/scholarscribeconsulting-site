@@ -56,7 +56,7 @@
     <div class="container page-head__grid">
       <div>
         <h1 class="h1 pre">DNB thesis submission: the <a href="https://www.natboard.edu.in/thesisonline/guidelines/Thesis%20protocol%20&amp;%20thesis%20submission%20guidelines.pdf" target="_blank" rel="noopener">NBEMS</a> rules, deadlines and fees</h1>
-        <p class="lead pre" data-el="answer">Every DNB and DrNB trainee must submit a thesis (<a href="https://www.natboard.edu.in/thesisonline/guidelines/Thesis%20protocol%20&amp;%20thesis%20submission%20guidelines.pdf" target="_blank" rel="noopener">NBEMS guideline, section IX</a>), online on the <a href="https://natboard.edu.in/thesisonline/index" target="_blank" rel="noopener">NBEMS thesis portal</a>. From the 2025 admission session, the protocol is due within one year of the scheduled last date of joining, and the thesis by 26 months from joining on a three-year course or 15 months on the two-year post-diploma course, under <a href="https://www.natboard.edu.in/viewNotice.php?NBE=MjltT2NzZ0lFTzExUi92YkUwdk5jUT09" target="_blank" rel="noopener">NBEMS's notice of 23 October 2026</a>. No thesis can be submitted more than two years after training was scheduled to end (<a href="https://www.natboard.edu.in/natboard-data/publicnotice/Notice_202607023329.pdf" target="_blank" rel="noopener">notice of 2 July 2026</a>).</p>
+        <p class="lead pre" data-el="answer">Every DNB and DrNB trainee must submit a thesis (<a href="https://www.natboard.edu.in/thesisonline/guidelines/Thesis%20protocol%20&amp;%20thesis%20submission%20guidelines.pdf" target="_blank" rel="noopener">NBEMS guideline, section IX</a>), online on the <a href="https://natboard.edu.in/thesisonline/index" target="_blank" rel="noopener">NBEMS thesis portal</a>. From the 2025 admission session, the protocol is due within one year of the scheduled last date of joining, which makes it <a href="/dnb-thesis-protocol-deadline/">28 February 2027 for the DNB 2025 batch</a>, and the thesis by 26 months from joining on a three-year course or 15 months on the two-year post-diploma course, under <a href="https://www.natboard.edu.in/viewNotice.php?NBE=MjltT2NzZ0lFTzExUi92YkUwdk5jUT09" target="_blank" rel="noopener">NBEMS's notice of 23 October 2026</a>. No thesis can be submitted more than two years after training was scheduled to end (<a href="https://www.natboard.edu.in/natboard-data/publicnotice/Notice_202607023329.pdf" target="_blank" rel="noopener">notice of 2 July 2026</a>).</p>
         <div class="page-head__actions pre">
           <a class="wa-btn" href="https://wa.me/917850989290?text=Hello%2C%20I%20would%20like%20a%20quote.%20%5BDNB%20thesis%20rules%20page%5D" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><img src="/assets/img/wa/WhatsAppButtonGreenLarge.svg" alt="Chat on WhatsApp" width="207" height="48"></a>
           <a class="textlink" href="#calc">Work out your dates</a>
@@ -126,10 +126,8 @@
       <div class="dlc rv" id="calc">
         <h3>Work out your dates</h3>
         <form class="dlc__form" onsubmit="return false">
-          <label>Date of joining <input type="date" id="c-join"></label>
-          <label>Course <select id="c-course"><option value="3">Broad or super speciality (three years)</option><option value="2">Post-diploma (two years)</option></select></label>
-          <label>Admission session <select id="c-session"><option value="new">2025 session or later</option><option value="old">Earlier session</option></select></label>
-          <label>Scheduled last date of joining after the last counselling round (2025 session or later) <input type="date" id="c-sched"></label>
+          <label>Your batch <select id="c-batch"><option value="dnb-2025">DNB, 2025 session</option><option value="drnb-2025">DrNB, 2025 session</option><option value="pd-2026">Post-diploma DNB, 2026 session</option><option value="dnb-2026">DNB, 2026 session</option><option value="pd-2025">Post-diploma DNB, 2025 session</option><option value="old3">Earlier session, three years</option><option value="old2">Earlier session, post-diploma, two years</option></select></label>
+          <label>Your date of joining <input type="date" id="c-join"></label>
         </form>
         <div class="dlc__out" id="c-out" aria-live="polite"></div>
         <div class="dlc__share dlc__share--tbl" id="c-share" hidden>
@@ -138,7 +136,7 @@
           <button type="button" class="btn btn--plain" id="c-ics" data-act="ics">Add to my calendar</button>
           <button type="button" class="btn btn--plain" id="c-copy" data-act="cp">Copy my dates</button>
         </div>
-        <p class="dlc__note">Worked in your browser from the tables above; the dates you type are never sent to us. Day counts take the date of joining as day one, which the guideline does not define, so treat the earlier date as yours. Check each date against your session's information bulletin.</p>
+        <p class="dlc__note">How each batch&rsquo;s protocol date is worked out, with MCC&rsquo;s schedules, is on the <a href="/dnb-thesis-protocol-deadline/">page of dates by batch</a>. Your own dates are worked in your browser from the tables above; the date you type is never sent to us. Day counts take the date of joining as day one, which the guideline does not define, so treat the earlier date as yours. Check each date against your session's information bulletin.</p>
       </div>
     </div>
   </section>
@@ -317,14 +315,19 @@
   function fmt(d){return d.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});}
   function parse(v){if(!v)return null;var p=v.split('-');if(p.length!==3)return null;var d=new Date(+p[0],+p[1]-1,+p[2]);return isNaN(d)?null:d;}
   function row(a,b){return '<tr><td>'+a+'</td><td>'+b+'</td></tr>';}
+  /* a batch: its name, the last joining date its counselling schedule prints (r: the one for radiodiagnosis), the years
+     of the course, p: that date may still move, x: the protocol date has passed */
+  var B={"dnb-2025":{"n":"DNB 2025","s":"2026-02-28","y":3},"drnb-2025":{"n":"DrNB 2025","s":"2026-10-06","y":3},"pd-2026":{"n":"Post-diploma DNB 2026","s":"2026-09-01","y":2},"dnb-2026":{"n":"DNB 2026","s":"2026-12-31","y":3,"p":1},"pd-2025":{"n":"Post-diploma DNB 2025","s":"2025-07-31","y":2,"r":"2025-09-24","x":1},"old3":{"n":"DNB","y":3},"old2":{"n":"DNB","y":2}};
   var URL0='https://scholarscribeconsulting.com/dnb-thesis-submission/',mine=[],cal=[];
   function two(n){return (n<10?'0':'')+n;}
   function ymd(d){return ''+d.getFullYear()+two(d.getMonth()+1)+two(d.getDate());}
-  /* the batch message: the rules everyone shares, the one common date when it is known, and the page for their own */
-  function batch(isNew,yrs,s){
-    var t=['DNB thesis dates, from the NBEMS notices:'];
-    if(isNew){
-      t.push(s?('Protocol: due by '+fmt(addMonths(s,12))+', the same date for everyone in the session (one year from the scheduled last date of joining).'):'Protocol: due one year from the scheduled last date of joining, the same date for everyone in the session.');
+  function on(s){return addMonths(parse(s),12);}
+  function when(b){return fmt(on(b.s))+(b.r?', or '+fmt(on(b.r))+' in radiodiagnosis':'');}
+  /* the batch message: the one date everyone shares, the rules, and the page for their own */
+  function batch(b){
+    var yrs=b.y,t=[b.s?b.n+' batch: thesis dates from the NBEMS and MCC papers.':'DNB thesis dates, from the NBEMS notices:'];
+    if(b.s){
+      t.push('Protocol: due by '+when(b)+(b.p?', if MCC keeps its last joining date':'')+', the same for the whole batch.');
       t.push('Thesis: due '+(yrs===3?26:15)+' months from your own date of joining.');
       t.push('Before the thesis: pass the Basic Course in Biomedical Research (BCBR). The final theory exam needs its certificate.');
     }else{
@@ -348,13 +351,12 @@
   }
   function run(){
     el('c-share').hidden=true;mine=[];cal=[];
-    var j=parse(el('c-join').value),s=parse(el('c-sched').value),yrs=+el('c-course').value,isNew=el('c-session').value==='new',out=el('c-out');
-    if(!j){out.innerHTML='<p>Enter your date of joining.</p>';return;}
-    var r='';
+    var b=B[el('c-batch').value],j=parse(el('c-join').value),yrs=b.y,isNew=!!b.s,out=el('c-out'),r='';
+    if(!isNew&&!j){out.innerHTML='<p>Enter your date of joining.</p>';return;}
     if(isNew){
-      r+=row('Protocol due',s?('by '+fmt(addMonths(s,12))+', one year from the scheduled last date of joining'):'enter the scheduled last date of joining');
+      r+=row('Protocol due','by '+when(b)+(b.x?'. This has passed; NBEMS may accept a late protocol with a penalty fee of Rs 10,000':b.p?', if MCC keeps its last joining date of '+fmt(parse(b.s)):', one year from the last scheduled joining date, '+fmt(parse(b.s))));
       r+=row('Before the thesis','pass the Basic Course in Biomedical Research; its certificate is also needed for the final theory examination');
-      r+=row('Thesis due',fmt(addMonths(j,yrs===3?26:15)));
+      r+=row('Thesis due',j?fmt(addMonths(j,yrs===3?26:15)):'enter your date of joining');
     }else{
       r+=row('Protocol due',fmt(addDays(j,(yrs===3?180:90)-1))+' (day '+(yrs===3?180:90)+')');
       r+=row('Research may start',fmt(addDays(j,yrs===3?180:90))+' (day '+(yrs===3?181:91)+')');
@@ -362,16 +364,20 @@
       r+=row('Thesis due',fmt(addMonths(j,yrs===3?26:15)));
       r+=row('Last date with the late fee',fmt(addMonths(j,yrs===3?27:16)));
     }
-    var end=addMonths(j,12*yrs);
-    r+=row('Training scheduled to end',fmt(end)+', if it runs '+yrs+' years from joining');
-    r+=row('Latest a thesis can be submitted',fmt(addMonths(end,24)));
-    r+=row('Course to be qualified by',fmt(addMonths(end,84)));
+    if(isNew&&!b.x)cal.push(['DNB thesis protocol due',on(b.s)]);
+    if(!isNew)cal.push(['DNB thesis protocol due',addDays(j,(yrs===3?180:90)-1)]);
+    if(j){
+      var end=addMonths(j,12*yrs);
+      r+=row('Training scheduled to end',fmt(end)+', if it runs '+yrs+' years from joining');
+      r+=row('Latest a thesis can be submitted',fmt(addMonths(end,24)));
+      r+=row('Course to be qualified by',fmt(addMonths(end,84)));
+      cal.push(['DNB thesis due',addMonths(j,yrs===3?26:15)]);
+      cal.push(['Last date a DNB thesis can be submitted',addMonths(end,24)]);
+    }
     out.innerHTML='<div class="tbl-wrap"><table class="tbl"><tbody>'+r+'</tbody></table></div>';
-    if(isNew){if(s)cal.push(['DNB thesis protocol due',addMonths(s,12)]);cal.push(['DNB thesis due',addMonths(j,yrs===3?26:15)]);}
-    else{cal.push(['DNB thesis protocol due',addDays(j,(yrs===3?180:90)-1)]);cal.push(['DNB thesis due',addMonths(j,yrs===3?26:15)]);}
-    cal.push(['Last date a DNB thesis can be submitted',addMonths(end,24)]);
     [].forEach.call(out.querySelectorAll('tr'),function(tr){mine.push(tr.cells[0].textContent+': '+tr.cells[1].textContent);});
-    el('c-send').href='https://wa.me/?text='+encodeURIComponent(batch(isNew,yrs,s));
+    el('c-ics').hidden=!cal.length;
+    el('c-send').href='https://wa.me/?text='+encodeURIComponent(batch(b));
     el('c-share').hidden=false;
   }
   el('c-ics').addEventListener('click',function(){
@@ -385,7 +391,8 @@
     if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(ok,function(){});return;}
     var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{if(document.execCommand('copy'))ok();}catch(e){}document.body.removeChild(a);
   });
-  ['c-join','c-sched','c-course','c-session'].forEach(function(i){var x=el(i);if(x){x.addEventListener('change',run);x.addEventListener('input',run);}});
+  ['c-join','c-batch'].forEach(function(i){var x=el(i);x.addEventListener('change',run);x.addEventListener('input',run);});
+  run();
 })();
 </script>
 </main>

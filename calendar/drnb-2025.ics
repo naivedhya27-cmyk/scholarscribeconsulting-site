@@ -1,0 +1,117 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholar Scribe Consulting//DNB thesis dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:DrNB 2025 thesis dates
+X-WR-CALNAME:DrNB 2025 thesis dates
+SOURCE;VALUE=URI:https://scholarscribeconsulting.com/calendar/drnb-2025.ic
+ s
+URL:https://scholarscribeconsulting.com/dnb-thesis-protocol-deadline/
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:drnb-2025-protocol-60@scholarscribeconsulting.com
+DTSTAMP:20261212T000000Z
+LAST-MODIFIED:20261212T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:DrNB 2025: thesis protocol due in 60 days (6 October 2027)
+DESCRIPTION:NBEMS gives one year from the scheduled last date of joining a
+ fter the last counselling round (notice of 23 October 2026). Last joining 
+ date: 6 October 2026. Papers and any change: https://scholarscribeconsulti
+ ng.com/dnb-thesis-protocol-deadline/?from=cal
+URL:https://scholarscribeconsulting.com/dnb-thesis-protocol-deadline/?from
+ =cal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DrNB 2025: thesis protocol due in 60 days (6 October 2027)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:drnb-2025-protocol-30@scholarscribeconsulting.com
+DTSTAMP:20261212T000000Z
+LAST-MODIFIED:20261212T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:DrNB 2025: thesis protocol due in 30 days (6 October 2027)
+DESCRIPTION:NBEMS gives one year from the scheduled last date of joining a
+ fter the last counselling round (notice of 23 October 2026). Last joining 
+ date: 6 October 2026. Papers and any change: https://scholarscribeconsulti
+ ng.com/dnb-thesis-protocol-deadline/?from=cal
+URL:https://scholarscribeconsulting.com/dnb-thesis-protocol-deadline/?from
+ =cal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DrNB 2025: thesis protocol due in 30 days (6 October 2027)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:drnb-2025-protocol-7@scholarscribeconsulting.com
+DTSTAMP:20261212T000000Z
+LAST-MODIFIED:20261212T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:DrNB 2025: thesis protocol due in 7 days (6 October 2027)
+DESCRIPTION:NBEMS gives one year from the scheduled last date of joining a
+ fter the last counselling round (notice of 23 October 2026). Last joining 
+ date: 6 October 2026. Papers and any change: https://scholarscribeconsulti
+ ng.com/dnb-thesis-protocol-deadline/?from=cal
+URL:https://scholarscribeconsulting.com/dnb-thesis-protocol-deadline/?from
+ =cal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DrNB 2025: thesis protocol due in 7 days (6 October 2027)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:drnb-2025-protocol@scholarscribeconsulting.com
+DTSTAMP:20261212T000000Z
+LAST-MODIFIED:20261212T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:DrNB 2025: thesis protocol due today
+DESCRIPTION:After today NBEMS may accept it with a penalty fee of Rs 10\,0
+ 00. NBEMS gives one year from the scheduled last date of joining after the
+  last counselling round (notice of 23 October 2026). Last joining date: 6 
+ October 2026. Papers and any change: https://scholarscribeconsulting.com/d
+ nb-thesis-protocol-deadline/?from=cal
+URL:https://scholarscribeconsulting.com/dnb-thesis-protocol-deadline/?from
+ =cal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DrNB 2025: thesis protocol due today
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:drnb-2025-thesis@scholarscribeconsulting.com
+DTSTAMP:20261212T000000Z
+LAST-MODIFIED:20261212T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:DrNB 2025: next\, the thesis
+DESCRIPTION:The thesis is due 26 months from your own date of joining. Wor
+ k out your date: https://scholarscribeconsulting.com/dnb-thesis-submission
+ /?from=cal
+URL:https://scholarscribeconsulting.com/dnb-thesis-submission/?from=cal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DrNB 2025: next\, the thesis
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

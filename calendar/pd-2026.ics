@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholar Scribe Consulting//DNB thesis dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Post-diploma DNB 2026 thesis dates
+X-WR-CALNAME:Post-diploma DNB 2026 thesis dates
+SOURCE;VALUE=URI:https://scholarscribeconsulting.com/calendar/pd-2026.ics
+URL:https://scholarscribeconsulting.com/dnb-thesis-protocol-deadline/
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:pd-2026-protocol-60@scholarscribeconsulting.com
+DTSTAMP:20261212T000000Z
+LAST-MODIFIED:20261212T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Post-diploma DNB 2026: thesis protocol due in 60 days (1 September
+  2027)
+DESCRIPTION:NBEMS gives one year from the scheduled last date of joining a
+ fter the last counselling round (notice of 23 October 2026). Last joining 
+ date: 1 September 2026. Papers and any change: https://scholarscribeconsul
+ ting.com/dnb-thesis-protocol-deadline/?from=cal
+URL:https://scholarscribeconsulting.com/dnb-thesis-protocol-deadline/?from
+ =cal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Post-diploma DNB 2026: thesis protocol due in 60 days (1 Septe
+ mber 2027)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pd-2026-protocol-30@scholarscribeconsulting.com
+DTSTAMP:20261212T000000Z
+LAST-MODIFIED:20261212T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Post-diploma DNB 2026: thesis protocol due in 30 days (1 September
+  2027)
+DESCRIPTION:NBEMS gives one year from the scheduled last date of joining a
+ fter the last counselling round (notice of 23 October 2026). Last joining 
+ date: 1 September 2026. Papers and any change: https://scholarscribeconsul
+ ting.com/dnb-thesis-protocol-deadline/?from=cal
+URL:https://scholarscribeconsulting.com/dnb-thesis-protocol-deadline/?from
+ =cal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Post-diploma DNB 2026: thesis protocol due in 30 days (1 Septe
+ mber 2027)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pd-2026-protocol-7@scholarscribeconsulting.com
+DTSTAMP:20261212T000000Z
+LAST-MODIFIED:20261212T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Post-diploma DNB 2026: thesis protocol due in 7 days (1 September 
+ 2027)
+DESCRIPTION:NBEMS gives one year from the scheduled last date of joining a
+ fter the last counselling round (notice of 23 October 2026). Last joining 
+ date: 1 September 2026. Papers and any change: https://scholarscribeconsul
+ ting.com/dnb-thesis-protocol-deadline/?from=cal
+URL:https://scholarscribeconsulting.com/dnb-thesis-protocol-deadline/?from
+ =cal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Post-diploma DNB 2026: thesis protocol due in 7 days (1 Septem
+ ber 2027)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pd-2026-protocol@scholarscribeconsulting.com
+DTSTAMP:20261212T000000Z
+LAST-MODIFIED:20261212T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Post-diploma DNB 2026: thesis protocol due today
+DESCRIPTION:After today NBEMS may accept it with a penalty fee of Rs 10\,0
+ 00. NBEMS gives one year from the scheduled last date of joining after the
+  last counselling round (notice of 23 October 2026). Last joining date: 1 
+ September 2026. Papers and any change: https://scholarscribeconsulting.com
+ /dnb-thesis-protocol-deadline/?from=cal
+URL:https://scholarscribeconsulting.com/dnb-thesis-protocol-deadline/?from
+ =cal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Post-diploma DNB 2026: thesis protocol due today
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pd-2026-thesis@scholarscribeconsulting.com
+DTSTAMP:20261212T000000Z
+LAST-MODIFIED:20261212T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:Post-diploma DNB 2026: next\, the thesis
+DESCRIPTION:The thesis is due 15 months from your own date of joining. Wor
+ k out your date: https://scholarscribeconsulting.com/dnb-thesis-submission
+ /?from=cal
+URL:https://scholarscribeconsulting.com/dnb-thesis-submission/?from=cal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Post-diploma DNB 2026: next\, the thesis
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

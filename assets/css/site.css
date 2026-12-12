@@ -470,6 +470,16 @@ button { font: inherit; }
   .dlc__share .btn { flex: 1 1 100%; }
   .tbl { font-size: .9rem; }
 }
+.btn[hidden] { display: none; }
+/* each batch's own date, and the dated list of rule changes (growth lane, 12 Dec 2026) */
+.svc .due { margin-top: 8px; font: 600 1.75rem/1.2 var(--f); letter-spacing: -.015em; color: var(--navy); }
+.svc .due + p { margin-top: 12px; }
+.svc .dlc__share { gap: 8px; }
+.svc .dlc__share .btn { padding: 12px 15px; }
+.due__left { display: block; margin-top: 4px; font: 500 1rem/1.4 var(--f); letter-spacing: 0; color: var(--ink-3); }
+.defs--dated .defs__item { grid-template-columns: minmax(0, 1fr); }
+.defs__date { display: block; margin-bottom: 4px; font-size: .92rem; color: var(--ink-3); }
+.defs--dated .fine { font-size: inherit; line-height: inherit; }
 /* the sample report page (growth lane, 12 Dec 2026): lines folded away until asked for, and a command to type */
 details summary { cursor: pointer; color: var(--blue); }
 code { font: 500 .92em/1.4 ui-monospace, Consolas, monospace; overflow-wrap: anywhere; }

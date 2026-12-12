@@ -1,0 +1,2 @@
+# calendar files keep their own line ends (RFC 5545 asks for CR LF)
+*.ics -text

@@ -4,7 +4,8 @@
    page's path).
    A page opened from a link someone shared (its address ends in ?from=batch) sends "/~in" and the page's path besides
    its view, and the page's name in the ready chat message gains "sent by a friend", which the reader sees and can
-   delete before sending. Sets no cookie and stores nothing in the browser. */
+   delete before sending. A page opened from an entry in one of our calendars (?from=cal) sends "/~ca" and the page's
+   path besides its view. Sets no cookie and stores nothing in the browser. */
 (function () {
   var u = "https://ssc-visits.vercel.app/api/v";
   function send(p, r) {
@@ -17,6 +18,7 @@
   var r = "";
   try { if (document.referrer) r = new URL(document.referrer).host; } catch (e) {}
   send(location.pathname, r);
+  if (/[?&]from=cal(&|$)/.test(location.search)) send("/~ca" + location.pathname, r);
   if (/[?&]from=batch(&|$)/.test(location.search)) {
     send("/~in" + location.pathname, r);
     try {
