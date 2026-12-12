@@ -185,6 +185,11 @@
       <h2 class="h2 rv">Run it yourself</h2>
       <p class="rv">The script needs R and one free package, <a href="https://cran.r-project.org/package=medicaldata" target="_blank" rel="noopener">medicaldata</a>, which carries the trial&rsquo;s data under the <a href="https://github.com/higgi13425/medicaldata/blob/master/LICENSE.md" target="_blank" rel="noopener">MIT licence</a>. Type <code>install.packages("medicaldata")</code> once, then run the script. It prints all 215 numbers of the report&rsquo;s four tables in a few seconds.</p>
       <p class="rv">If one of your numbers is not the same, <a href="mailto:academic@scholarscribeconsulting.com">write to us</a> and we will look into it.</p>
+      <h3 class="rv" id="more">The same code on 200 more questions</h3>
+      <p class="rv">The code that wrote this report was also run on 200 questions drawn by a computer from 38 open clinical data sets, with 99 to 15,524 patients each. In those reports 24,316 figures were worked out a second time by separate code, and all of them agree. In 36 of the 200 the data could not support every term of the adjusted model, so that model is not in the count.</p>
+      <p class="rv">This tests the arithmetic only, and some of the questions make little clinical sense because a computer drew them. Whether a test and its wording suit your study is a doctor&rsquo;s judgement, and a doctor checks every file before it goes to you.</p>
+      <p class="rv">You can check any row of the list in R. For row 2, install the free package ISwR and type <code>addmargins(table(ISwR::stroke$dead, ISwR::stroke$minf))</code>. It gives 74 of 479 and 23 of 343, the counts in the list.</p>
+      <p class="rv"><a class="btn btn--plain" data-act="dl" href="/assets/files/statistics-report-checks.csv" download>The 200 questions and results</a></p>
     </div>
   </section>
 
