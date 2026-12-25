@@ -497,3 +497,22 @@ code { font: 500 .92em/1.4 ui-monospace, Consolas, monospace; overflow-wrap: any
   /* the floating chat button waits while the page's own chat button is on the screen, so it never covers the links beside it */
   .wa-float.is-away { visibility: hidden; opacity: 0; }
 }
+/* the accuracy calculators (growth lane, 25 Dec 2026): the answer, the line to print, and the interval drawn on a line with the claim as a
+   dashed mark */
+.acc .dlc__form { margin-top: 0; }
+.acc .dlc__out > * + * { margin-top: 14px; }
+.acc .dlc__out p { color: var(--ink-2); }
+.acc .dlc__out .acc__res { font: 600 1.3rem/1.4 var(--f); letter-spacing: -.01em; color: var(--ink); }
+.acc .dlc__out .acc__lab { margin-top: 20px; font: 600 .9rem/1.4 var(--f); color: var(--ink); }
+.acc .dlc__out .acc__lab + .quote { margin-top: 6px; }
+.acc .dlc__out .quote { color: var(--ink); }
+.ivl { position: relative; height: 82px; margin: 0 16px; }
+.ivl span { position: absolute; }
+.ivl .ivl__x { left: 0; right: 0; top: 54px; height: 1px; background: var(--line-2); }
+.ivl .ivl__t { top: 61px; transform: translateX(-50%); font: 400 .82rem/1.2 var(--f); color: var(--ink-3); white-space: nowrap; }
+.ivl .ivl__c { top: 2px; width: 1.5px; height: 52px; margin-left: -.75px; background: repeating-linear-gradient(to bottom, var(--ink-3) 0 6px, transparent 6px 10px); }
+.ivl .ivl__c b { position: absolute; top: 0; left: 9px; font: 500 .86rem/1.2 var(--f); color: var(--ink-2); white-space: nowrap; }
+.ivl .ivl__c--l b { left: auto; right: 9px; }
+.ivl .ivl__b { top: 34px; height: 6px; border-radius: 3px; background: var(--navy); }
+.ivl .ivl__d { top: 37px; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; background: var(--navy); box-shadow: 0 0 0 2px #fff; }
+.ivl .ivl__b::before, .ivl .ivl__d::before { content: ""; position: absolute; inset: -12px 0; }

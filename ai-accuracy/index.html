@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to measure AI accuracy: confidence interval calculator | Scholar Scribe Consulting</title>
+<meta name="description" content="Type in the cases tested and the cases right: the accuracy, its 95% interval, whether a claim such as over 90% holds, and how many cases it needs.">
+<link rel="canonical" href="https://scholarscribeconsulting.com/ai-accuracy/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scholar Scribe Consulting">
+<meta property="og:url" content="https://scholarscribeconsulting.com/ai-accuracy/">
+<meta property="og:title" content="How to measure AI accuracy: confidence interval calculator | Scholar Scribe Consulting">
+<meta property="og:description" content="Type in the cases tested and the cases right: the accuracy, its 95% interval, whether a claim such as over 90% holds, and how many cases it needs.">
+<meta property="og:image" content="https://scholarscribeconsulting.com/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="preload" href="/assets/fonts/switzer-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/switzer-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
+<script>(function(){var h=document.documentElement;h.classList.add('js');setTimeout(function(){if(!window.__ssReady)h.classList.add('reveal-all');},3000);})();</script>
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script src="/assets/js/site.js" defer></script>
+<script src="/assets/js/visits.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="nav" aria-label="Main">
+    <a class="nav__logo" href="/" aria-label="Scholar Scribe Consulting, home"><img src="/assets/img/lockup.png" alt="Scholar Scribe Consulting" width="781" height="240"></a>
+    <div class="nav__links">
+      <a href="/report-checks/">Report checks</a>
+      <a href="/evidence-reviews/">Evidence reviews</a>
+      <a href="/researchers/">For researchers</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+    </div>
+    <a class="btn btn--primary btn--sm nav__cta" href="/contact/">Request a quote</a>
+    <button class="nav__burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+  </nav>
+  <div class="menu" id="menu" aria-hidden="true">
+    <a href="/">Home</a>
+    <a href="/report-checks/">Report checks</a>
+    <a href="/evidence-reviews/">Evidence reviews</a>
+    <a href="/researchers/">For researchers</a>
+    <a href="/about/">About</a>
+    <a href="/contact/">Contact</a>
+    <a class="btn btn--primary" href="/contact/">Request a quote</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-head">
+    <div class="container page-head__grid">
+      <div>
+        <h1 class="h1 pre" data-split>How to measure your AI&rsquo;s accuracy, and how sure the number is</h1>
+        <p class="lead pre" data-el="answer">Test it on cases like your customers&rsquo; own, count the right answers, and print the share right with its 95% interval. The interval shows what the number supports: 186 right out of 200 is 93.0%, but the interval starts at 88.6%, so that test does not show &ldquo;over 90%&rdquo;.</p>
+        <div class="page-head__actions pre">
+          <a class="btn btn--primary" href="#tool">Check your number</a>
+          <a class="textlink" href="#service">Have your claims checked</a>
+        </div>
+      </div>
+      <figure class="page-head__fig pre" data-el="sample">
+        <article class="sheet sheet--issue">
+          <div class="issue__top"><span class="issue__brand"><img src="/assets/img/mark.png" alt="" width="587" height="600">Claim check</span><span class="issue__no">Claim 3 of 14</span></div>
+          <h4 class="issue__title">&ldquo;Over 90%&rdquo; is more than the test shows</h4>
+          <div class="issue__pair">
+            <div class="issue__q issue__q--report"><small>Product page</small><p><span class="hl">Over 90% accurate</span> on customer questions.</p></div>
+            <div class="issue__q issue__q--source"><small>Test log, 12 October 2026</small><p>200 questions: <span class="hl">186 right</span>, 14 wrong.</p></div>
+          </div>
+          <div class="issue__sec"><h5>What the record shows</h5><p>93.0% right, with a 95% interval of 88.6% to 95.8%. The interval starts below 90%.</p></div>
+          <div class="issue__sec"><h5>A line to print instead</h5><p>93.0% of 200 customer questions answered correctly (95% interval 88.6% to 95.8%), tested in October 2026.</p></div>
+          <div class="issue__sec"><h5>To print &ldquo;over 90%&rdquo;</h5><p>Test 740 questions or more, if the real accuracy is 93%.</p></div>
+        </article>
+        <figcaption class="caption">One finding from a claim check. The product, the log and the numbers are invented.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section--wash" id="tool">
+    <div class="container rules">
+      <h2 class="h2 rv">Confidence interval calculator for an accuracy number</h2>
+      <p class="rv">Type in your own test; the numbers in the boxes are the invented example above. The 95% interval is the range in which the accuracy on all such cases plausibly lies. There is a calculator for <a href="#versions">two versions of a product</a> and one for <a href="#marks">answers marked by a model</a> further down.</p>
+      <div class="dlc acc rv" data-el="tool">
+        <form class="dlc__form" onsubmit="return false">
+          <label>Cases tested<input id="a-n" type="number" inputmode="numeric" min="1" step="1" value="200"></label>
+          <label>Cases right<input id="a-k" type="number" inputmode="numeric" min="0" step="1" value="186"></label>
+          <label>The claim: over how many per cent?<input id="a-x" type="number" inputmode="decimal" min="0" max="100" step="any" value="90"></label>
+          <label>The margin you want, in points either side<input id="a-m" type="number" inputmode="decimal" min="0" max="50" step="any" value="2"></label>
+        </form>
+        <div class="dlc__out" id="a-out" data-el="tool-out" aria-live="polite"></div>
+        <div class="dlc__share" id="a-share" hidden>
+          <button type="button" class="btn btn--primary" id="a-copy" data-act="cp">Copy the line to print</button>
+          <a class="btn btn--plain" id="a-send" data-act="sh" href="https://wa.me/?text=" target="_blank" rel="noopener">Send to a colleague on WhatsApp</a>
+        </div>
+        <p class="dlc__note">Worked in your browser; your numbers are never sent to us.</p>
+      </div>
+      <p class="rv">This is the Wilson score interval, one of the two kinds <a href="https://arxiv.org/abs/2503.01747" target="_blank" rel="noopener">a 2025 paper on testing language models</a> recommends for tests of fewer than a few hundred cases, where the usual formula comes out too narrow. The page counts a claim of &ldquo;over 90%&rdquo; as shown when the whole interval lies above 90%.</p>
+    </div>
+  </section>
+
+  <section class="section" id="versions">
+    <div class="container rules">
+      <h2 class="h2 rv">Is the new version better, or was it chance?</h2>
+      <p class="rv">Run both versions on the same cases. A case both get right, or both get wrong, says nothing about which is better, so this calculator, McNemar&rsquo;s exact test, takes only the cases where they disagree.</p>
+      <div class="dlc acc rv">
+        <form class="dlc__form" onsubmit="return false">
+          <label>Cases tested on both<input id="b-n" type="number" inputmode="numeric" min="1" step="1" value="200"></label>
+          <label>Only the new version right<input id="b-b" type="number" inputmode="numeric" min="0" step="1" value="14"></label>
+          <label>Only the old version right<input id="b-c" type="number" inputmode="numeric" min="0" step="1" value="5"></label>
+        </form>
+        <div class="dlc__out" id="b-out" aria-live="polite"></div>
+        <div class="dlc__share" id="b-share" hidden>
+          <button type="button" class="btn btn--primary" id="b-copy" data-act="cp">Copy the line to print</button>
+        </div>
+      </div>
+      <p class="rv">Small tests can only show large gains. <a href="https://aclanthology.org/2020.emnlp-main.745/" target="_blank" rel="noopener">A study of published comparisons</a> worked out that a benchmark of 147 cases could reliably show only gains of 5.3 points or more, and that the gains small tests do show tend to look bigger than they are.</p>
+    </div>
+  </section>
+
+  <section class="section section--wash" id="marks">
+    <div class="container rules">
+      <h2 class="h2 rv">When a model marks the answers</h2>
+      <p class="rv">A model that marks answers, often called an LLM judge, makes mistakes of its own, and they move the score. Have people mark some of the same answers, then type in how often the model agreed with them.</p>
+      <div class="dlc acc rv">
+        <form class="dlc__form" onsubmit="return false">
+          <label>Answers the model marked<input id="c-n" type="number" inputmode="numeric" min="1" step="1" value="1000"></label>
+          <label>Of these, it marked right<input id="c-k" type="number" inputmode="numeric" min="0" step="1" value="900"></label>
+          <label>Answers people marked right<input id="c-m1" type="number" inputmode="numeric" min="1" step="1" value="100"></label>
+          <label>Of these, the model marked right too<input id="c-c1" type="number" inputmode="numeric" min="0" step="1" value="98"></label>
+          <label>Answers people marked wrong<input id="c-m0" type="number" inputmode="numeric" min="1" step="1" value="100"></label>
+          <label>Of these, the model marked wrong too<input id="c-c0" type="number" inputmode="numeric" min="0" step="1" value="60"></label>
+        </form>
+        <div class="dlc__out" id="c-out" aria-live="polite"></div>
+        <div class="dlc__share" id="c-share" hidden>
+          <button type="button" class="btn btn--primary" id="c-copy" data-act="cp">Copy the line to print</button>
+        </div>
+      </div>
+      <p class="rv">The correction comes from medical screening tests, by way of <a href="https://arxiv.org/abs/2511.21140" target="_blank" rel="noopener">a 2026 paper on models that mark answers</a>. In its simulations the interval worked out from the model&rsquo;s marks alone almost never held the real accuracy, and the corrected one held it about 95% of the time. It takes the people&rsquo;s marks as the truth, and the answers they mark have to come from the same test.</p>
+    </div>
+  </section>
+
+  <section class="section" id="steps">
+    <div class="container split">
+      <div class="split__head sticky">
+        <h2 class="h2 rv">How to measure AI accuracy, step by step</h2>
+        <p class="lead rv">Settle the first three steps before any answer is marked.</p>
+      </div>
+      <ol class="defs">
+        <li class="defs__item rv"><span class="defs__n">1</span><div><h3>Say what counts as right</h3><p>Write the marking rule down, with an example of a right and a wrong answer, before anyone sees what the product says.</p></div></li>
+        <li class="defs__item rv"><span class="defs__n">2</span><div><h3>Take cases like your customers&rsquo; own</h3><p>Draw them from real use, and leave out any case the product was built or tuned on. In <a href="https://www.federalregister.gov/citation/90-FR-18857" target="_blank" rel="noopener">a case settled in the United States</a>, a detector of AI writing was sold as over 98% accurate on all kinds of text. The complaint said its model had been trained on academic writing only, and testing put it at around 53% on AI-written text of other kinds.</p></div></li>
+        <li class="defs__item rv"><span class="defs__n">3</span><div><h3>Settle the number of cases</h3><p>Take it from the claim you want to print, with the <a href="#cases">table below</a>. Then test them all: a test that stops when the score looks good reads too high.</p></div></li>
+        <li class="defs__item rv"><span class="defs__n">4</span><div><h3>Mark every answer</h3><p>By people who cannot see which version gave it, or by a model whose marks people have checked. An answer the product refuses to give is a case too, and step 1 says how it counts.</p></div></li>
+        <li class="defs__item rv"><span class="defs__n">5</span><div><h3>Do the sum</h3><p>Accuracy is the right answers divided by all the cases tested, times 100. The calculator adds the interval.</p></div></li>
+        <li class="defs__item rv"><span class="defs__n">6</span><div><h3>Print the whole of it</h3><p>The share right, its interval, how many cases there were and of what kind, and the month of the test.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section--wash" id="cases">
+    <div class="container rules">
+      <h2 class="h2 rv">How many cases a claim needs</h2>
+      <p class="rv">If no answer is wrong, 35 cases are enough to show &ldquo;over 90%&rdquo;. Once some are wrong it takes far more, and the closer the real accuracy is to the claim, the more it takes.</p>
+      <div class="tbl-wrap rv">
+        <table class="tbl tbl--stack">
+          <caption>Fewest cases that show each claim</caption>
+          <thead><tr><th>Claim</th><th>No answer wrong</th><th>Real accuracy just above the claim</th><th>Real accuracy further above it</th></tr></thead>
+          <tbody>
+            <tr><td>Over 80%</td><td data-th="No answer wrong">16</td><td data-th="Real accuracy just above the claim">481 at 85%</td><td data-th="Real accuracy further above it">112 at 90%</td></tr>
+            <tr><td>Over 90%</td><td data-th="No answer wrong">35</td><td data-th="Real accuracy just above the claim">740 at 93%</td><td data-th="Real accuracy further above it">254 at 95%</td></tr>
+            <tr><td>Over 95%</td><td data-th="No answer wrong">73</td><td data-th="Real accuracy just above the claim">849 at 97%</td><td data-th="Real accuracy further above it">337 at 98%</td></tr>
+            <tr><td>Over 98%</td><td data-th="No answer wrong">189</td><td data-th="Real accuracy just above the claim">1,356 at 99%</td><td data-th="Real accuracy further above it">510 at 99.5%</td></tr>
+            <tr><td>Over 99%</td><td data-th="No answer wrong">381</td><td data-th="Real accuracy just above the claim">2,717 at 99.5%</td><td data-th="Real accuracy further above it">878 at 99.8%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="rv">The real accuracy is what the product would score on all such cases. With the numbers in the last two columns, or more, the test has at least an 80% chance of showing the claim.</p>
+      <div class="tbl-wrap rv">
+        <table class="tbl tbl--stack">
+          <caption>The same 93% right, on more cases</caption>
+          <thead><tr><th>Size of the test</th><th>95% interval</th><th>&ldquo;Over 90%&rdquo;</th></tr></thead>
+          <tbody>
+            <tr><td>100 cases</td><td data-th="95% interval">86.3% to 96.6%</td><td data-th="&ldquo;Over 90%&rdquo;">Not shown</td></tr>
+            <tr><td>200 cases</td><td data-th="95% interval">88.6% to 95.8%</td><td data-th="&ldquo;Over 90%&rdquo;">Not shown</td></tr>
+            <tr><td>500 cases</td><td data-th="95% interval">90.4% to 94.9%</td><td data-th="&ldquo;Over 90%&rdquo;">Shown</td></tr>
+            <tr><td>1,000 cases</td><td data-th="95% interval">91.2% to 94.4%</td><td data-th="&ldquo;Over 90%&rdquo;">Shown</td></tr>
+            <tr><td>5,000 cases</td><td data-th="95% interval">92.3% to 93.7%</td><td data-th="&ldquo;Over 90%&rdquo;">Shown</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="h2 rv">Four ways a correct sum still misleads</h2>
+      <div class="cols2">
+        <div class="col rv"><h3>Ten questions about one document</h3><p>They are not ten separate cases. If the document confuses the product, all ten can go wrong together, and <a href="https://arxiv.org/abs/2503.01747" target="_blank" rel="noopener">an interval that treats them as separate</a> comes out too narrow. Count documents, or ask one question of each.</p></div>
+        <div class="col rv"><h3>Looking for something rare</h3><p>If 5 payments in 100 are fraud, a product that flags nothing is right 95% of the time. Print two numbers: the share of the fraud it caught, and the share of the good payments it flagged.</p></div>
+        <div class="col rv"><h3>A perfect score on a small test</h3><p>With 20 right out of 20 the usual formula gives an interval with no width at all, as if 100% were certain. The Wilson interval runs from 83.9% to 100%.</p></div>
+        <div class="col rv"><h3>The best of many versions</h3><p>When ten versions are tested and the best score is printed, part of its lead is luck. Test the winner again on cases none of them has seen.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--rule">
+    <div class="container split">
+      <div class="split__head">
+        <h2 class="h2 rv">Who asks for the evidence</h2>
+        <p class="lead rv">Buyers ask before they sign. Regulators ask whether you had it when you made the claim.</p>
+      </div>
+      <div class="rv">
+        <table class="numbers">
+          <tbody>
+            <tr><td>43%</td><td>of the 335 business buyers <a href="https://research-hub.g2.com/ai-speeds-discovery-trust-still-decides" target="_blank" rel="noopener">G2 interviewed in 2026</a> demand extensive proof of success from a vendor.</td></tr>
+            <tr><td>60%</td><td>or more of the buyers in <a href="https://www.forrester.com/blogs/state-of-business-buying-2026/" target="_blank" rel="noopener">Forrester&rsquo;s survey of nearly 18,000</a> report buying some form of trial, where a product meets the buyer&rsquo;s own cases.</td></tr>
+            <tr><td>34%</td><td>of the executives in <a href="https://www.idc.com/resource-center/blog/the-enterprise-ai-deal-has-changed-heres-what-vendors-need-to-prove/" target="_blank" rel="noopener">IDC&rsquo;s September 2026 survey</a> count a lack of transparency about the model and its data among their top frustrations with AI vendors, and 31% count overpromising.</td></tr>
+            <tr><td>2025</td><td>In the detector case above, the US Federal Trade Commission&rsquo;s <a href="https://www.ftc.gov/news-events/news/press-releases/2025/08/ftc-approves-final-order-against-workado-llc-which-misrepresented-accuracy-its-artificial" target="_blank" rel="noopener">final order</a> bars claims of effectiveness unless the evidence for them is held when they are made, and has the firm keep it.</td></tr>
+            <tr><td>2027</td><td>From 2 December 2027 the <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj" target="_blank" rel="noopener">EU AI Act</a> has the high-risk systems listed in its Annex III declare their accuracy, and the measure used, in the instructions for use. The date was set by <a href="https://eur-lex.europa.eu/eli/reg/2026/1744/oj" target="_blank" rel="noopener">an amendment of July 2026</a>.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--wash" id="service">
+    <div class="container">
+      <h2 class="h2 rv">Have your accuracy claims checked before you print them</h2>
+      <div class="svcs">
+        <div class="svc rv">
+          <h3>Claim check</h3>
+          <p>Send the page, deck or paper that carries your numbers, with the test records behind them. Each number is traced to its record and worked out again.</p>
+          <ul class="bullets">
+            <li>What is printed, what the record shows, and a line to print instead</li>
+            <li>The sources marked, so your team can check each finding</li>
+            <li>The sums in R, with the script</li>
+          </ul>
+        </div>
+        <div class="svc rv">
+          <h3>Evaluation plan</h3>
+          <p>Before you test: the marking rule, the kind of cases, who marks them, and how the result will be worked out, written down in advance.</p>
+          <ul class="bullets">
+            <li>The number of cases, from the claim you want to make</li>
+            <li>A dated plan to show a buyer beside the result</li>
+            <li>The analysis itself, once your test is done</li>
+          </ul>
+        </div>
+      </div>
+      <p class="rv muted" style="margin-top:28px">Buy either one finished, or have us work beside your team from the plan to the printed line. Reports that rest on references and quotations go through our <a href="/report-checks/">report checks</a>. You can read a <a href="/statistics-report-sample/">full sample of our statistics</a> first, and see <a href="/check-before-you-pay/">who we are and how paying works</a>.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container rules">
+      <h2 class="h2 rv">Questions people ask</h2>
+      <h3 class="rv">How do you calculate the accuracy of an AI model?</h3>
+      <p class="rv">Divide the right answers by all the cases tested and multiply by 100: 186 right out of 200 is 93.0%. When the model answers yes or no, the right answers are the correct yeses and the correct noes together.</p>
+      <h3 class="rv">How do you test the accuracy of an AI agent?</h3>
+      <p class="rv">Say in advance what a finished task looks like, and count a task as right only when the agent got there. An agent can do the same task differently each time, so use many tasks with one run each, not a few tasks run many times: the calculator takes every case as a separate one.</p>
+      <h3 class="rv">What is a good accuracy for an AI product?</h3>
+      <p class="rv">There is no one number. It depends on what a wrong answer costs, and on how well people do the same work. Give people the same cases and compare the two with the <a href="#versions">second calculator</a>.</p>
+      <h3 class="rv">Is accuracy the same as precision?</h3>
+      <p class="rv">No. Accuracy is the share of all answers that are right. Precision is the share of the cases a product flagged that it was right to flag, and recall is the share of the cases it should have flagged that it did flag. Each is a count out of a count, so the first calculator works for all three.</p>
+    </div>
+  </section>
+
+  <section class="section section--rule">
+    <div class="container rules">
+      <h2 class="h2 rv">Sources</h2>
+      <ol class="plainlist" data-el="sources">
+        <li><a href="https://arxiv.org/abs/2503.01747" target="_blank" rel="noopener">Bowyer, Aitchison and Ivanova, Don&rsquo;t Use the CLT in LLM Evals With Fewer Than a Few Hundred Datapoints, ICML 2025</a></li>
+        <li><a href="https://arxiv.org/abs/2511.21140" target="_blank" rel="noopener">Lee and others, How to Correctly Report LLM-as-a-Judge Evaluations, ICML 2026</a></li>
+        <li><a href="https://aclanthology.org/2020.emnlp-main.745/" target="_blank" rel="noopener">Card and others, With Little Power Comes Great Responsibility, EMNLP 2020</a></li>
+        <li><a href="https://www.federalregister.gov/citation/90-FR-18857" target="_blank" rel="noopener">US Federal Trade Commission, analysis of the proposed consent order, Federal Register, 2 May 2025</a></li>
+        <li><a href="https://www.ftc.gov/news-events/news/press-releases/2025/08/ftc-approves-final-order-against-workado-llc-which-misrepresented-accuracy-its-artificial" target="_blank" rel="noopener">US Federal Trade Commission, final order, 28 August 2025</a></li>
+        <li><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj" target="_blank" rel="noopener">Regulation (EU) 2024/1689, the AI Act, Articles 13 and 15</a></li>
+        <li><a href="https://eur-lex.europa.eu/eli/reg/2026/1744/oj" target="_blank" rel="noopener">Regulation (EU) 2026/1744, amending Article 113 of the AI Act</a></li>
+        <li><a href="https://research-hub.g2.com/ai-speeds-discovery-trust-still-decides" target="_blank" rel="noopener">G2 Research, interviews with 335 business professionals, September 2026</a></li>
+        <li><a href="https://www.forrester.com/blogs/state-of-business-buying-2026/" target="_blank" rel="noopener">Forrester, The State Of Business Buying, 2026</a></li>
+        <li><a href="https://www.idc.com/resource-center/blog/the-enterprise-ai-deal-has-changed-heres-what-vendors-need-to-prove/" target="_blank" rel="noopener">IDC, C-Suite Tech Survey, September 2026</a></li>
+      </ol>
+      <p class="rv" data-el="reviewed">Last updated and reviewed on <time datetime="2026-12-25">25 December 2026</time>. The calculators give the same results as R: prop.test without the continuity correction, binom.test, and exact binomial sums for the number of cases, which is rounded up when it is very large.</p>
+    </div>
+  </section>
+
+<div data-el="check" id="check">
+
+  <section class="contact">
+    <div class="container contact__grid">
+      <div>
+        <h2 class="h2 rv">Send the page, deck or paper that carries your numbers, and the date you need it by.</h2>
+        <p class="lead rv">Send it on WhatsApp or by email. A first look is free: we reply in writing with what it needs, the scope and a price, before you pay anything.</p>
+        <div class="contact__actions rv"><a class="wa-btn" href="https://wa.me/917850989290?text=Hello%2C%20I%20would%20like%20a%20quote.%20%5BAI%20accuracy%20page%5D" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><img src="/assets/img/wa/WhatsAppButtonGreenLarge.svg" alt="Chat on WhatsApp" width="207" height="48"></a><a class="btn btn--plain" href="mailto:academic@scholarscribeconsulting.com">Email us</a></div>
+      </div>
+      <div class="reach rv">
+        <div class="reach__row"><small>WhatsApp</small><a href="https://wa.me/917850989290?text=Hello%2C%20I%20would%20like%20a%20quote.%20%5BAI%20accuracy%20page%5D" target="_blank" rel="noopener">+91 78509 89290</a></div>
+        <div class="reach__row"><small>Email</small><span class="reach__mail"><a href="mailto:academic@scholarscribeconsulting.com">academic@scholarscribeconsulting.com</a><button class="copy-btn" type="button" data-copy="academic@scholarscribeconsulting.com">Copy</button></span></div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<script>
+(function(){
+  /* sums: the same answers as R's prop.test (correct = FALSE) and binom.test, exact binomial sums, and the correction printed by Lee and others (2026) */
+  var Z=1.959963984540054,ZP=0.8416212335729143;
+  /* Wilson score interval, 95%, for k right out of n */
+  function wilson(k,n){var p=k/n,q=Z*Z/n,c=(p+q/2)/(1+q),h=Z*Math.sqrt(p*(1-p)/n+q/(4*n))/(1+q);return [k===0?0:Math.max(0,c-h),k===n?1:Math.min(1,c+h)];}
+  /* fewest cases that bring that interval to m either side, at a share right of p */
+  function forMargin(p,m){var v=p*(1-p),z=Z*Z;return Math.max(1,Math.ceil(z*(v+Math.sqrt(v*v+m*m*(1-4*v)))/(2*m*m)-z-1e-9));}
+  /* the chance of at most e wrong answers in n cases, each wrong with chance q */
+  function atMost(e,n,q){var t=n*Math.log(1-q),r=Math.log(q/(1-q)),s=0,j;for(j=0;j<=e;j++){s+=Math.exp(t);t+=Math.log((n-j)/(j+1))+r;}return s;}
+  /* the number of cases from which a test shows "over X" at least 80% of the time, when the real accuracy is p. least(e) is the smallest test that
+     still shows it with e wrong answers; the chance dips just before each of these sizes, so they are tried from the top down. A very large number
+     comes from the usual formula, rounded up */
+  function forClaim(p,X){
+    if(!(p>X))return Infinity;
+    var a=Z*Math.sqrt(X*(1-X)),g=Math.pow((a+ZP*Math.sqrt(p*(1-p)))/(p-X),2),e=0;
+    function least(e){var s=(a+Math.sqrt(a*a+4*(1-X)*e))/(2*(1-X));return Math.floor(s*s)+1;}
+    if(p===1)return least(0);
+    if(g*(1-X)>1600)return Math.ceil(g*1.04/100)*100;
+    while(least(e)<1.2*g+80)e++;
+    while(e>=0&&atMost(e,least(e+1)-1,1-p)>=0.8)e--;
+    return least(e+1);
+  }
+  /* exact paired test: b cases only the new version got right, c only the old one */
+  function paired(b,c){var n=b+c,k=Math.min(b,c),t=-n*Math.LN2,s=0,i;for(i=0;i<=k;i++){s+=Math.exp(t);t+=Math.log((n-i)/(i+1));}return Math.min(1,2*s);}
+  /* a model's marks corrected: it marked k of n right; of m1 answers people marked right it agreed on c1, of m0 they marked wrong, on c0 */
+  function corrected(k,n,c1,m1,c0,m0){
+    if(c1/m1+c0/m0<=1)return null;
+    var z=Z*Z,N=n+z,M1=m1+2,M0=m0+2,p=(k+z/2)/N,q1=(c1+1)/M1,q0=(c0+1)/M0,J=q0+q1-1,t,d,s;
+    if(J<=0)return null;
+    t=(p+q0-1)/J;d=2*z*(t*q1*(1-q1)/M1-(1-t)*q0*(1-q0)/M0);
+    s=Math.sqrt(p*(1-p)/N+(1-t)*(1-t)*q0*(1-q0)/M0+t*t*q1*(1-q1)/M1)/J;
+    function clip(x){return Math.min(1,Math.max(0,x));}
+    return [clip((k/n+c0/m0-1)/(c0/m0+c1/m1-1)),clip(t+d-Z*s),clip(t+d+Z*s)];
+  }
+  /* end of sums */
+
+  var URL0='https://scholarscribeconsulting.com/ai-accuracy/',said={a:'',b:'',c:''};
+  function el(i){return document.getElementById(i);}
+  function num(i){var v=el(i).value.trim();return v===''?NaN:Number(v);}
+  function whole(x){return x>=0&&x<=1e7&&x===Math.floor(x);}
+  function big(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,',');}
+  function pct(x){if(x===0||x===1)return x*100+'%';var d=1,s=(100*x).toFixed(1);while(d<4&&(Number(s)===100||Number(s)===0))s=(100*x).toFixed(++d);return s+'%';}
+  function pts(x){var s=(100*x).toFixed(1);return s+(s==='1.0'?' point':' points');}
+  function show(id,html,text){el(id+'-out').innerHTML=html;el(id+'-share').hidden=!text;said[id]=text||'';}
+  function toPrint(t,after){return '<p class="acc__lab">A line to print</p><p class="quote">'+t+'</p>'+(after?'<p>'+after+'</p>':'');}
+  /* the interval on a line: its two ends, the share right, and the claim or the raw score as a dashed mark */
+  function line(w,p,mark,label){
+    var lo=Math.min(w[0],mark)*100,hi=Math.max(w[1],mark)*100,s=[0.5,1,2,5,10,20],g=(hi-lo)*0.08,i=0,a,b,v,h='';
+    for(;i<6;i++){a=Math.max(0,Math.floor((lo-g)/s[i])*s[i]);b=Math.min(100,Math.ceil((hi+g)/s[i])*s[i]);if((b-a)/s[i]<=5)break;}
+    function at(x){return 'left:'+((x*100-a)/(b-a)*100).toFixed(2)+'%';}
+    for(v=a;v<b+0.01;v+=s[i])h+='<span class="ivl__t" style="'+at(v/100)+'">'+Number(v.toFixed(1))+'%</span>';
+    return '<div class="ivl" aria-hidden="true"><span class="ivl__x"></span>'+h+'<span class="ivl__c'+((mark*100-a)/(b-a)>0.55?' ivl__c--l':'')+'" style="'+at(mark)+'"><b>'+label+'</b></span>'+
+      '<span class="ivl__b" title="95% interval '+pct(w[0])+' to '+pct(w[1])+'" style="'+at(w[0])+';width:'+((w[1]-w[0])*100/(b-a)*100).toFixed(2)+'%"></span><span class="ivl__d" title="'+pct(p)+'" style="'+at(p)+'"></span></div>';
+  }
+  function one(){
+    var n=num('a-n'),k=num('a-k'),x=num('a-x'),m=num('a-m'),bad=!whole(n)||n<1?'Type the number of cases tested, as a whole number.':!whole(k)?'Type how many of them were right, as a whole number.':k>n?'There are more right answers than cases tested: check the two numbers.':'';
+    if(bad){show('a','<p>'+bad+'</p>');return;}
+    var p=k/n,w=wilson(k,n),X=x>0&&x<100?x/100:null,most=Math.ceil(w[0]*100-1e-9)-1,h='<p class="acc__res">'+pct(p)+' right, 95% interval '+pct(w[0])+' to '+pct(w[1])+'</p>',v='',C='&ldquo;Over '+x+'%&rdquo;',t,q;
+    if(X!==null){
+      if(Math.abs(X-p)<1e-9)X=p;
+      h+=line(w,p,X,'over '+x+'%');
+      if(w[0]>X)v='<strong>'+C+' is shown.</strong> The whole interval lies above it.';
+      else{
+        v='<strong>'+C+' is not shown.</strong> '+(p>X?'The interval starts below it.':p<X?'The share right is lower than that.':'The share right is no higher than that.')+(most>0?' The most this test shows is &ldquo;over '+most+'%&rdquo;.':'');
+        q=forClaim(p,X);
+        v+=p===1?' With no answer wrong it takes '+big(q)+' cases.':p>X?' If the real accuracy is '+pct(p)+', a test of '+big(q)+' cases or more has at least an 80% chance of showing it.':' More cases will not change that unless the accuracy rises.';
+      }
+      h+='<p>'+v+'</p>';
+    }
+    if(m>0&&m<50){q=forMargin(p,m/100);h+='<p>'+(n>=q?'The interval is already within '+m+(m===1?' point':' points')+' either side.':'An interval of '+m+(m===1?' point':' points')+' either side takes '+big(q)+' cases at this accuracy.')+'</p>';}
+    t=big(k)+' of '+big(n)+' cases were right: '+pct(p)+' (95% interval '+pct(w[0])+' to '+pct(w[1])+').';
+    show('a',h+toPrint(t,'Beside it, say what kind of cases they were and when you tested.'),t);
+    el('a-send').href='https://wa.me/?text='+encodeURIComponent(t+(X===null?'':'\n"Over '+x+'%" is '+(w[0]>X?'':'not ')+'shown by this test.')+'\nCheck your own number: '+URL0+'?from=batch');
+  }
+  function two(){
+    var n=num('b-n'),b=num('b-b'),c=num('b-c'),bad=!whole(n)||n<1?'Type the number of cases tested, as a whole number.':!whole(b)||!whole(c)?'Type both counts, as whole numbers.':b+c>n?'The two counts together are more than the cases tested: check the numbers.':'';
+    if(bad){show('b','<p>'+bad+'</p>');return;}
+    var p=paired(b,c),d=b-c,D=Math.abs(d),P=p<0.001?'p < 0.001':'p = '+p.toFixed(Math.abs(p-0.05)<0.005?4:3),T='McNemar\'s exact test, '+P,h,t;
+    h='<p class="acc__res">'+(d===0?'Both versions got the same number right':'The new version got '+big(D)+(d>0?' more':' fewer')+(D===1?' case':' cases')+' right: '+pts(D/n))+'</p>';
+    if(b+c===0)h+='<p>They never disagreed, so these cases cannot tell them apart.</p>';
+    else if(d===0)h+='<p><strong>There is nothing between them on these cases.</strong></p>';
+    else h+='<p><strong>'+(p<0.05?'That is more than chance would usually give.':'That could still be chance.')+'</strong> If the two were equally good, a split at least as uneven as '+big(Math.max(b,c))+' to '+big(Math.min(b,c))+' would come up '+(p<0.001?'less than 0.1%':pct(p))+' of the time'+(p<0.05?'.':'; the usual bar is below 5%.')+(b+c<6?' With fewer than six disagreements no split can get below 5%.':'')+'</p>';
+    t='On the same '+big(n)+' cases, the new version was right on '+big(b)+' that the old one got wrong, and wrong on '+big(c)+' that the old one got right: '+(d===0?'no difference':pts(D/n)+(d>0?' more':' fewer'))+' ('+T+').';
+    show('b',h+toPrint(t.replace('<','&lt;')),t);
+  }
+  function three(){
+    var n=num('c-n'),k=num('c-k'),m1=num('c-m1'),c1=num('c-c1'),m0=num('c-m0'),c0=num('c-c0'),bad=![n,k,m1,c1,m0,c0].every(whole)||n<1||m1<1||m0<1?'Type all six counts, as whole numbers.':k>n||c1>m1||c0>m0?'One of the counts is larger than the number it comes out of: check the numbers.':'',r,h,t;
+    if(bad){show('c','<p>'+bad+'</p>');return;}
+    r=corrected(k,n,c1,m1,c0,m0);
+    if(!r){show('c','<p>On the answers people checked, the model did no better than chance, so its marks cannot be corrected. Have people mark the answers.</p>');return;}
+    h='<p class="acc__res">Corrected: '+pct(r[0])+' right, 95% interval '+pct(r[1])+' to '+pct(r[2])+'</p>'+line([r[1],r[2]],r[0],k/n,'the model&rsquo;s marks')+
+      '<p>The model marked '+pct(k/n)+' of the answers right. Where people checked it, it passed '+pct(1-c0/m0)+' of the wrong answers and failed '+pct(1-c1/m1)+' of the right ones, and the corrected number allows for both. The more answers people check, the narrower the interval.</p>';
+    t=big(n)+' answers marked by a model, corrected against '+big(m1+m0)+' marked by people: '+pct(r[0])+' right (95% interval '+pct(r[1])+' to '+pct(r[2])+').';
+    show('c',h+toPrint(t),t);
+  }
+  ['a','b','c'].forEach(function(id){
+    var b=el(id+'-copy'),label=b.textContent,f={a:one,b:two,c:three}[id];
+    [].forEach.call(document.querySelectorAll('input[id^="'+id+'-"]'),function(i){i.addEventListener('input',f);});
+    b.addEventListener('click',function(){
+      function ok(){b.textContent='Copied';setTimeout(function(){b.textContent=label;},1600);}
+      function byHand(){var a=document.createElement('textarea');a.value=said[id];a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{if(document.execCommand('copy'))ok();}catch(e){}document.body.removeChild(a);}
+      if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(said[id]).then(ok,byHand);else byHand();
+    });
+    f();
+  });
+})();
+</script>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div>
+        <a class="footer__logo" href="/" aria-label="Scholar Scribe Consulting, home"><img src="/assets/img/lockup.png" alt="Scholar Scribe Consulting" width="781" height="240"></a>
+        <p class="footer__line">Report checks and evidence reviews, with every finding checked and signed off by a physician.</p>
+      </div>
+      <ul class="footer__links">
+        <li><a href="/report-checks/">Report checks</a></li>
+        <li><a href="/evidence-reviews/">Evidence reviews</a></li>
+        <li><a href="/researchers/">For researchers</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/contact/">Contact</a></li>
+        <li><a href="/check-before-you-pay/">Before you pay</a></li>
+        <li><a href="/privacy/">Privacy</a></li>
+      </ul>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; 2026 Scholar Scribe Consulting</span>
+      <span><a href="mailto:academic@scholarscribeconsulting.com">academic@scholarscribeconsulting.com</a> &middot; WhatsApp <a href="https://wa.me/917850989290?text=Hello%2C%20I%20would%20like%20a%20quote.%20%5BAI%20accuracy%20page%5D" target="_blank" rel="noopener">+91 78509 89290</a> &middot; India Standard Time (UTC+5:30)</span>
+    </div>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/917850989290?text=Hello%2C%20I%20would%20like%20a%20quote.%20%5BAI%20accuracy%20page%5D" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><img src="/assets/img/wa/WhatsAppButtonGreenMedium.svg" alt="Chat on WhatsApp" width="189" height="40"></a>
+
+</body>
+</html>
