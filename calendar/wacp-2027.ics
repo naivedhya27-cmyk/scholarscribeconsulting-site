@@ -1,0 +1,101 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholar Scribe Consulting//West African college dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:WACP examination and dissertation dates
+X-WR-CALNAME:WACP examination and dissertation dates
+SOURCE;VALUE=URI:https://scholarscribeconsulting.com/calendar/wacp-2027.ic
+ s
+URL:https://scholarscribeconsulting.com/west-africa-dissertation-guideline
+ s/
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:wacp-2027-due-7@scholarscribeconsulting.com
+DTSTAMP:20261225T000000Z
+LAST-MODIFIED:20261225T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:WACP: registration for April 2027 closes in 7 days (4 January 2027
+ )
+DESCRIPTION:The signed dissertation has to reach the college by the end of
+  the application date. The papers behind it\, and any change: https://scho
+ larscribeconsulting.com/west-africa-dissertation-guidelines/?from=cal
+URL:https://scholarscribeconsulting.com/west-africa-dissertation-guideline
+ s/?from=cal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:WACP: registration for April 2027 closes in 7 days (4 January 
+ 2027)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wacp-2027-due@scholarscribeconsulting.com
+DTSTAMP:20261225T000000Z
+LAST-MODIFIED:20261225T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:WACP: registration for April 2027 closes today
+DESCRIPTION:The signed dissertation has to reach the college by the end of
+  the application date. The papers behind it\, and any change: https://scho
+ larscribeconsulting.com/west-africa-dissertation-guidelines/?from=cal
+URL:https://scholarscribeconsulting.com/west-africa-dissertation-guideline
+ s/?from=cal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:WACP: registration for April 2027 closes today
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wacp-2027-membership@scholarscribeconsulting.com
+DTSTAMP:20261225T000000Z
+LAST-MODIFIED:20261225T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:WACP: membership screening examination
+DESCRIPTION:From the college's flyer for February and April 2027. The pape
+ rs behind it\, and any change: https://scholarscribeconsulting.com/west-af
+ rica-dissertation-guidelines/?from=cal
+URL:https://scholarscribeconsulting.com/west-africa-dissertation-guideline
+ s/?from=cal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wacp-2027-primary@scholarscribeconsulting.com
+DTSTAMP:20261225T000000Z
+LAST-MODIFIED:20261225T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:WACP: primary examination
+DESCRIPTION:From the college's flyer for February and April 2027. The pape
+ rs behind it\, and any change: https://scholarscribeconsulting.com/west-af
+ rica-dissertation-guidelines/?from=cal
+URL:https://scholarscribeconsulting.com/west-africa-dissertation-guideline
+ s/?from=cal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wacp-2027-fellowship@scholarscribeconsulting.com
+DTSTAMP:20261225T000000Z
+LAST-MODIFIED:20261225T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:WACP: fellowship examination begins
+DESCRIPTION:It runs to Saturday 10 April 2027\, in Ibadan\, Abuja and Accr
+ a. The papers behind it\, and any change: https://scholarscribeconsulting.
+ com/west-africa-dissertation-guidelines/?from=cal
+URL:https://scholarscribeconsulting.com/west-africa-dissertation-guideline
+ s/?from=cal
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,106 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholar Scribe Consulting//West African college dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:WACS examination and dissertation dates
+X-WR-CALNAME:WACS examination and dissertation dates
+SOURCE;VALUE=URI:https://scholarscribeconsulting.com/calendar/wacs-2027.ic
+ s
+URL:https://scholarscribeconsulting.com/west-africa-dissertation-guideline
+ s/
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:wacs-2027-due-30@scholarscribeconsulting.com
+DTSTAMP:20261225T000000Z
+LAST-MODIFIED:20261225T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:WACS: on the usual rule\, dissertation for October 2027 due in 30 
+ days (30 April 2027)
+DESCRIPTION:WACS takes the dissertation one session ahead: by 30 April for
+  October and by 31 October for April. Its notice for October 2027 is not o
+ ut yet\, and this calendar changes when it is. The papers behind it\, and 
+ any change: https://scholarscribeconsulting.com/west-africa-dissertation-g
+ uidelines/?from=cal
+URL:https://scholarscribeconsulting.com/west-africa-dissertation-guideline
+ s/?from=cal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:WACS: on the usual rule\, dissertation for October 2027 due in
+  30 days (30 April 2027)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wacs-2027-due-7@scholarscribeconsulting.com
+DTSTAMP:20261225T000000Z
+LAST-MODIFIED:20261225T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:WACS: on the usual rule\, dissertation for October 2027 due in 7 d
+ ays (30 April 2027)
+DESCRIPTION:WACS takes the dissertation one session ahead: by 30 April for
+  October and by 31 October for April. Its notice for October 2027 is not o
+ ut yet\, and this calendar changes when it is. The papers behind it\, and 
+ any change: https://scholarscribeconsulting.com/west-africa-dissertation-g
+ uidelines/?from=cal
+URL:https://scholarscribeconsulting.com/west-africa-dissertation-guideline
+ s/?from=cal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:WACS: on the usual rule\, dissertation for October 2027 due in
+  7 days (30 April 2027)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wacs-2027-due@scholarscribeconsulting.com
+DTSTAMP:20261225T000000Z
+LAST-MODIFIED:20261225T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:WACS: on the usual rule\, dissertation for October 2027 due today
+DESCRIPTION:WACS takes the dissertation one session ahead: by 30 April for
+  October and by 31 October for April. Its notice for October 2027 is not o
+ ut yet\, and this calendar changes when it is. The papers behind it\, and 
+ any change: https://scholarscribeconsulting.com/west-africa-dissertation-g
+ uidelines/?from=cal
+URL:https://scholarscribeconsulting.com/west-africa-dissertation-guideline
+ s/?from=cal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:WACS: on the usual rule\, dissertation for October 2027 due to
+ day
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wacs-2027-april-2028@scholarscribeconsulting.com
+DTSTAMP:20261225T000000Z
+LAST-MODIFIED:20261225T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:WACS: on the usual rule\, dissertation for April 2028 due
+DESCRIPTION:By 31 October for April\, in each notice since December 2023. 
+ A Sunday in 2027\, so plan for Friday 29 October. The papers behind it\, a
+ nd any change: https://scholarscribeconsulting.com/west-africa-dissertatio
+ n-guidelines/?from=cal
+URL:https://scholarscribeconsulting.com/west-africa-dissertation-guideline
+ s/?from=cal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:WACS: on the usual rule\, dissertation for April 2028 due
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

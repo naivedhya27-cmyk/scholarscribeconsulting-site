@@ -1,0 +1,173 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholar Scribe Consulting//West African college dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:GCPS examination and dissertation dates
+X-WR-CALNAME:GCPS examination and dissertation dates
+SOURCE;VALUE=URI:https://scholarscribeconsulting.com/calendar/gcps-2027.ic
+ s
+URL:https://scholarscribeconsulting.com/west-africa-dissertation-guideline
+ s/
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:gcps-2027-proposal-02@scholarscribeconsulting.com
+DTSTAMP:20261225T000000Z
+LAST-MODIFIED:20261225T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:GCPS: proposals can go in this month
+DESCRIPTION:The online windows for proposals are February\, June and Octob
+ er. The papers behind it\, and any change: https://scholarscribeconsulting
+ .com/west-africa-dissertation-guidelines/?from=cal
+URL:https://scholarscribeconsulting.com/west-africa-dissertation-guideline
+ s/?from=cal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gcps-2027-due-30@scholarscribeconsulting.com
+DTSTAMP:20261225T000000Z
+LAST-MODIFIED:20261225T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:GCPS: dissertation for September 2027 due in 30 days (30 March 202
+ 7)
+DESCRIPTION:The online window is March\; the college's checklist ends it o
+ n 30 March. The papers behind it\, and any change: https://scholarscribeco
+ nsulting.com/west-africa-dissertation-guidelines/?from=cal
+URL:https://scholarscribeconsulting.com/west-africa-dissertation-guideline
+ s/?from=cal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GCPS: dissertation for September 2027 due in 30 days (30 March
+  2027)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gcps-2027-window-03@scholarscribeconsulting.com
+DTSTAMP:20261225T000000Z
+LAST-MODIFIED:20261225T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:GCPS: the March window for dissertations opens
+DESCRIPTION:For the September 2027 examinations. The papers behind it\, an
+ d any change: https://scholarscribeconsulting.com/west-africa-dissertation
+ -guidelines/?from=cal
+URL:https://scholarscribeconsulting.com/west-africa-dissertation-guideline
+ s/?from=cal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gcps-2027-due-7@scholarscribeconsulting.com
+DTSTAMP:20261225T000000Z
+LAST-MODIFIED:20261225T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:GCPS: dissertation for September 2027 due in 7 days (30 March 2027
+ )
+DESCRIPTION:The online window is March\; the college's checklist ends it o
+ n 30 March. The papers behind it\, and any change: https://scholarscribeco
+ nsulting.com/west-africa-dissertation-guidelines/?from=cal
+URL:https://scholarscribeconsulting.com/west-africa-dissertation-guideline
+ s/?from=cal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GCPS: dissertation for September 2027 due in 7 days (30 March 
+ 2027)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gcps-2027-due@scholarscribeconsulting.com
+DTSTAMP:20261225T000000Z
+LAST-MODIFIED:20261225T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:GCPS: dissertation for September 2027 due today
+DESCRIPTION:The online window is March\; the college's checklist ends it o
+ n 30 March. The papers behind it\, and any change: https://scholarscribeco
+ nsulting.com/west-africa-dissertation-guidelines/?from=cal
+URL:https://scholarscribeconsulting.com/west-africa-dissertation-guideline
+ s/?from=cal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GCPS: dissertation for September 2027 due today
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gcps-2027-proposal-06@scholarscribeconsulting.com
+DTSTAMP:20261225T000000Z
+LAST-MODIFIED:20261225T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:GCPS: proposals can go in this month
+DESCRIPTION:The online windows for proposals are February\, June and Octob
+ er. The papers behind it\, and any change: https://scholarscribeconsulting
+ .com/west-africa-dissertation-guidelines/?from=cal
+URL:https://scholarscribeconsulting.com/west-africa-dissertation-guideline
+ s/?from=cal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gcps-2027-window-09@scholarscribeconsulting.com
+DTSTAMP:20261225T000000Z
+LAST-MODIFIED:20261225T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:GCPS: the September window for dissertations opens
+DESCRIPTION:For the March 2028 examinations. The papers behind it\, and an
+ y change: https://scholarscribeconsulting.com/west-africa-dissertation-gui
+ delines/?from=cal
+URL:https://scholarscribeconsulting.com/west-africa-dissertation-guideline
+ s/?from=cal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gcps-2027-window-09-end@scholarscribeconsulting.com
+DTSTAMP:20261225T000000Z
+LAST-MODIFIED:20261225T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:GCPS: dissertation for March 2028 due
+DESCRIPTION:The college's checklist ends the September window on 30 Septem
+ ber. The papers behind it\, and any change: https://scholarscribeconsultin
+ g.com/west-africa-dissertation-guidelines/?from=cal
+URL:https://scholarscribeconsulting.com/west-africa-dissertation-guideline
+ s/?from=cal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GCPS: dissertation for March 2028 due
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gcps-2027-proposal-10@scholarscribeconsulting.com
+DTSTAMP:20261225T000000Z
+LAST-MODIFIED:20261225T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:GCPS: proposals can go in this month
+DESCRIPTION:The online windows for proposals are February\, June and Octob
+ er. The papers behind it\, and any change: https://scholarscribeconsulting
+ .com/west-africa-dissertation-guidelines/?from=cal
+URL:https://scholarscribeconsulting.com/west-africa-dissertation-guideline
+ s/?from=cal
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

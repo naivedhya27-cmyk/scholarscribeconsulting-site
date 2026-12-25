@@ -1,0 +1,98 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholar Scribe Consulting//West African college dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:NPMCN examination and dissertation dates
+X-WR-CALNAME:NPMCN examination and dissertation dates
+SOURCE;VALUE=URI:https://scholarscribeconsulting.com/calendar/npmcn-2027.i
+ cs
+URL:https://scholarscribeconsulting.com/west-africa-dissertation-guideline
+ s/
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:npmcn-2027-due-30@scholarscribeconsulting.com
+DTSTAMP:20261225T000000Z
+LAST-MODIFIED:20261225T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:NPMCN: registration for March to May 2027 closes in 30 days (28 Fe
+ bruary 2027)
+DESCRIPTION:Late registration runs to 7 March 2027\, with a late fee of 20
+ \,000 naira. The papers behind it\, and any change: https://scholarscribec
+ onsulting.com/west-africa-dissertation-guidelines/?from=cal
+URL:https://scholarscribeconsulting.com/west-africa-dissertation-guideline
+ s/?from=cal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NPMCN: registration for March to May 2027 closes in 30 days (2
+ 8 February 2027)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:npmcn-2027-due-7@scholarscribeconsulting.com
+DTSTAMP:20261225T000000Z
+LAST-MODIFIED:20261225T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:NPMCN: registration for March to May 2027 closes in 7 days (28 Feb
+ ruary 2027)
+DESCRIPTION:Late registration runs to 7 March 2027\, with a late fee of 20
+ \,000 naira. The papers behind it\, and any change: https://scholarscribec
+ onsulting.com/west-africa-dissertation-guidelines/?from=cal
+URL:https://scholarscribeconsulting.com/west-africa-dissertation-guideline
+ s/?from=cal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NPMCN: registration for March to May 2027 closes in 7 days (28
+  February 2027)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:npmcn-2027-due@scholarscribeconsulting.com
+DTSTAMP:20261225T000000Z
+LAST-MODIFIED:20261225T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:NPMCN: registration for March to May 2027 closes today
+DESCRIPTION:Late registration runs to 7 March 2027\, with a late fee of 20
+ \,000 naira. The papers behind it\, and any change: https://scholarscribec
+ onsulting.com/west-africa-dissertation-guidelines/?from=cal
+URL:https://scholarscribeconsulting.com/west-africa-dissertation-guideline
+ s/?from=cal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NPMCN: registration for March to May 2027 closes today
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:npmcn-2027-late@scholarscribeconsulting.com
+DTSTAMP:20261225T000000Z
+LAST-MODIFIED:20261225T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:NPMCN: late registration closes
+DESCRIPTION:For the March to May 2027 examinations\, with a late fee of 20
+ \,000 naira. The papers behind it\, and any change: https://scholarscribec
+ onsulting.com/west-africa-dissertation-guidelines/?from=cal
+URL:https://scholarscribeconsulting.com/west-africa-dissertation-guideline
+ s/?from=cal
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NPMCN: late registration closes
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
